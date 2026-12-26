@@ -1,0 +1,739 @@
+address,size,file,static,name,declaration
+0x01840840,48,src/main.c,,system_data,SYSTEM_DATA system_data
+0x01840870,560,src/main.c,,db,sceGsDBuff db
+0x01840AA0,32,src/main.c,,rdata,u_char rdata[32]
+0x01840AC0,32,src/main.c,,rdata1,u_char rdata1[32]
+0x01840AE0,560,src/main.c,,db2,sceGsDBuff db2
+0x01840D10,36,src/main.c,,pad1,PAD_READ_WORK pad1
+0x01840D38,36,src/main.c,,pad2,PAD_READ_WORK pad2
+0x01840D60,32,src/game.c,,font_tex,TEXTURE_INFO font_tex
+0x01840D80,48,src/game.c,static,item0,DEBUG_ITEM item0[6]
+0x01840DB0,402880,src/game.c,,_game_work,GAME_WORK _game_work
+0x018A3370,32,src/util.c,static,anm_to_dir_table,float anm_to_dir_table[8]
+0x018A3390,64,src/actor.c,static,anm_table,int anm_table[16]
+0x018A33D0,576,src/actor.c,static,mv_param,MV_PARAM mv_param[4][6][2]
+0x018A3610,576,src/actor.c,static,mv_param2,MV_PARAM mv_param2[4][6][2]
+0x018A3850,64,src/actor.c,static,angle_table,float angle_table[16]
+0x018A3890,80,src/actor.c,,PlCtrl,PLAYER_CONTROL PlCtrl
+0x018A38E0,4,src/system_act.c,,system_act_str,char *system_act_str[1]
+0x018A38E8,56,src/system_act.c,,system_act,int system_act[14]
+0x018A3920,11928,src/file.c,,apd_file,APD_FILE_INFO apd_file[497]
+0x018A67B8,1296,src/file.c,,global_act_file,FILE_INFO global_act_file[81]
+0x018A6CC8,24,src/file.c,,area0000,ACT_FILE_INFO area0000[1]
+0x018A6CE0,24,src/file.c,,area0100,ACT_FILE_INFO area0100[1]
+0x018A6CF8,24,src/file.c,,area0200,ACT_FILE_INFO area0200[1]
+0x018A6D10,24,src/file.c,,area0300,ACT_FILE_INFO area0300[1]
+0x018A6D28,24,src/file.c,,area0400,ACT_FILE_INFO area0400[1]
+0x018A6D40,72,src/file.c,,area0500,ACT_FILE_INFO area0500[3]
+0x018A6D88,24,src/file.c,,area0600,ACT_FILE_INFO area0600[1]
+0x018A6DA0,24,src/file.c,,area0700,ACT_FILE_INFO area0700[1]
+0x018A6DB8,24,src/file.c,,area0800,ACT_FILE_INFO area0800[1]
+0x018A6DD0,24,src/file.c,,area0900,ACT_FILE_INFO area0900[1]
+0x018A6DE8,24,src/file.c,,area1000,ACT_FILE_INFO area1000[1]
+0x018A6E00,24,src/file.c,,area1100,ACT_FILE_INFO area1100[1]
+0x018A6E18,24,src/file.c,,area0001,ACT_FILE_INFO area0001[1]
+0x018A6E30,1320,src/file.c,,area0101,ACT_FILE_INFO area0101[55]
+0x018A7358,744,src/file.c,,area0201,ACT_FILE_INFO area0201[31]
+0x018A7640,3216,src/file.c,,area0301,ACT_FILE_INFO area0301[134]
+0x018A82D0,2616,src/file.c,,area0401,ACT_FILE_INFO area0401[109]
+0x018A8D08,456,src/file.c,,area0501,ACT_FILE_INFO area0501[19]
+0x018A8ED0,24,src/file.c,,area0601,ACT_FILE_INFO area0601[1]
+0x018A8EE8,24,src/file.c,,area0701,ACT_FILE_INFO area0701[1]
+0x018A8F00,24,src/file.c,,area0801,ACT_FILE_INFO area0801[1]
+0x018A8F18,24,src/file.c,,area0901,ACT_FILE_INFO area0901[1]
+0x018A8F30,24,src/file.c,,area1001,ACT_FILE_INFO area1001[1]
+0x018A8F48,24,src/file.c,,area1101,ACT_FILE_INFO area1101[1]
+0x018A8F60,48,src/file.c,,area0002,ACT_FILE_INFO area0002[2]
+0x018A8F90,2616,src/file.c,,area0102,ACT_FILE_INFO area0102[109]
+0x018A99C8,3120,src/file.c,,area0202,ACT_FILE_INFO area0202[130]
+0x018AA5F8,3384,src/file.c,,area0302,ACT_FILE_INFO area0302[141]
+0x018AB330,6216,src/file.c,,area0402,ACT_FILE_INFO area0402[259]
+0x018ACB78,2016,src/file.c,,area0502,ACT_FILE_INFO area0502[84]
+0x018AD358,24,src/file.c,,area0602,ACT_FILE_INFO area0602[1]
+0x018AD370,24,src/file.c,,area0702,ACT_FILE_INFO area0702[1]
+0x018AD388,24,src/file.c,,area0802,ACT_FILE_INFO area0802[1]
+0x018AD3A0,24,src/file.c,,area0902,ACT_FILE_INFO area0902[1]
+0x018AD3B8,24,src/file.c,,area1002,ACT_FILE_INFO area1002[1]
+0x018AD3D0,24,src/file.c,,area1102,ACT_FILE_INFO area1102[1]
+0x018AD3E8,24,src/file.c,,area0003,ACT_FILE_INFO area0003[1]
+0x018AD400,1032,src/file.c,,area0103,ACT_FILE_INFO area0103[43]
+0x018AD808,3864,src/file.c,,area0203,ACT_FILE_INFO area0203[161]
+0x018AE720,2280,src/file.c,,area0303,ACT_FILE_INFO area0303[95]
+0x018AF008,3192,src/file.c,,area0403,ACT_FILE_INFO area0403[133]
+0x018AFC80,384,src/file.c,,area0503,ACT_FILE_INFO area0503[16]
+0x018AFE00,24,src/file.c,,area0603,ACT_FILE_INFO area0603[1]
+0x018AFE18,6264,src/file.c,,area0703,ACT_FILE_INFO area0703[261]
+0x018B1690,6264,src/file.c,,area0803,ACT_FILE_INFO area0803[261]
+0x018B2F08,24,src/file.c,,area0903,ACT_FILE_INFO area0903[1]
+0x018B2F20,24,src/file.c,,area1003,ACT_FILE_INFO area1003[1]
+0x018B2F38,288,src/file.c,,area1103,ACT_FILE_INFO area1103[12]
+0x018B3058,24,src/file.c,,area0004,ACT_FILE_INFO area0004[1]
+0x018B3070,2256,src/file.c,,area0104,ACT_FILE_INFO area0104[94]
+0x018B3940,3744,src/file.c,,area0204,ACT_FILE_INFO area0204[156]
+0x018B47E0,3192,src/file.c,,area0304,ACT_FILE_INFO area0304[133]
+0x018B5458,3504,src/file.c,,area0404,ACT_FILE_INFO area0404[146]
+0x018B6208,264,src/file.c,,area0504,ACT_FILE_INFO area0504[11]
+0x018B6310,24,src/file.c,,area0604,ACT_FILE_INFO area0604[1]
+0x018B6328,24,src/file.c,,area0704,ACT_FILE_INFO area0704[1]
+0x018B6340,24,src/file.c,,area0804,ACT_FILE_INFO area0804[1]
+0x018B6358,24,src/file.c,,area0904,ACT_FILE_INFO area0904[1]
+0x018B6370,24,src/file.c,,area1004,ACT_FILE_INFO area1004[1]
+0x018B6388,24,src/file.c,,area1104,ACT_FILE_INFO area1104[1]
+0x018B63A0,2304,src/file.c,,area0005,ACT_FILE_INFO area0005[96]
+0x018B6CA0,7776,src/file.c,,area0105,ACT_FILE_INFO area0105[324]
+0x018B8B00,5064,src/file.c,,area0205,ACT_FILE_INFO area0205[211]
+0x018B9EC8,3600,src/file.c,,area0305,ACT_FILE_INFO area0305[150]
+0x018BACD8,2016,src/file.c,,area0405,ACT_FILE_INFO area0405[84]
+0x018BB4B8,2880,src/file.c,,area0505,ACT_FILE_INFO area0505[120]
+0x018BBFF8,168,src/file.c,,area0605,ACT_FILE_INFO area0605[7]
+0x018BC0A0,24,src/file.c,,area0705,ACT_FILE_INFO area0705[1]
+0x018BC0B8,24,src/file.c,,area0805,ACT_FILE_INFO area0805[1]
+0x018BC0D0,24,src/file.c,,area0905,ACT_FILE_INFO area0905[1]
+0x018BC0E8,24,src/file.c,,area1005,ACT_FILE_INFO area1005[1]
+0x018BC100,24,src/file.c,,area1105,ACT_FILE_INFO area1105[1]
+0x018BC118,1416,src/file.c,,area0006,ACT_FILE_INFO area0006[59]
+0x018BC6A0,5736,src/file.c,,area0106,ACT_FILE_INFO area0106[239]
+0x018BDD08,7464,src/file.c,,area0206,ACT_FILE_INFO area0206[311]
+0x018BFA30,4752,src/file.c,,area0306,ACT_FILE_INFO area0306[198]
+0x018C0CC0,8232,src/file.c,,area0406,ACT_FILE_INFO area0406[343]
+0x018C2CE8,8952,src/file.c,,area0506,ACT_FILE_INFO area0506[373]
+0x018C4FE0,1296,src/file.c,,area0606,ACT_FILE_INFO area0606[54]
+0x018C54F0,24,src/file.c,,area0706,ACT_FILE_INFO area0706[1]
+0x018C5508,24,src/file.c,,area0806,ACT_FILE_INFO area0806[1]
+0x018C5520,24,src/file.c,,area0906,ACT_FILE_INFO area0906[1]
+0x018C5538,24,src/file.c,,area1006,ACT_FILE_INFO area1006[1]
+0x018C5550,24,src/file.c,,area1106,ACT_FILE_INFO area1106[1]
+0x018C5568,1704,src/file.c,,area0007,ACT_FILE_INFO area0007[71]
+0x018C5C10,8808,src/file.c,,area0107,ACT_FILE_INFO area0107[367]
+0x018C7E78,10560,src/file.c,,area0207,ACT_FILE_INFO area0207[440]
+0x018CA7B8,8064,src/file.c,,area0307,ACT_FILE_INFO area0307[336]
+0x018CC738,7608,src/file.c,,area0407,ACT_FILE_INFO area0407[317]
+0x018CE4F0,6264,src/file.c,,area0507,ACT_FILE_INFO area0507[261]
+0x018CFD68,1320,src/file.c,,area0607,ACT_FILE_INFO area0607[55]
+0x018D0290,24,src/file.c,,area0707,ACT_FILE_INFO area0707[1]
+0x018D02A8,24,src/file.c,,area0807,ACT_FILE_INFO area0807[1]
+0x018D02C0,24,src/file.c,,area0907,ACT_FILE_INFO area0907[1]
+0x018D02D8,24,src/file.c,,area1007,ACT_FILE_INFO area1007[1]
+0x018D02F0,24,src/file.c,,area1107,ACT_FILE_INFO area1107[1]
+0x018D0308,456,src/file.c,,area0008,ACT_FILE_INFO area0008[19]
+0x018D04D0,6072,src/file.c,,area0108,ACT_FILE_INFO area0108[253]
+0x018D1C88,10872,src/file.c,,area0208,ACT_FILE_INFO area0208[453]
+0x018D4700,7296,src/file.c,,area0308,ACT_FILE_INFO area0308[304]
+0x018D6380,6792,src/file.c,,area0408,ACT_FILE_INFO area0408[283]
+0x018D7E08,4968,src/file.c,,area0508,ACT_FILE_INFO area0508[207]
+0x018D9170,696,src/file.c,,area0608,ACT_FILE_INFO area0608[29]
+0x018D9428,24,src/file.c,,area0708,ACT_FILE_INFO area0708[1]
+0x018D9440,48,src/file.c,,area0808,ACT_FILE_INFO area0808[2]
+0x018D9470,48,src/file.c,,area0908,ACT_FILE_INFO area0908[2]
+0x018D94A0,264,src/file.c,,area1008,ACT_FILE_INFO area1008[11]
+0x018D95A8,48,src/file.c,,area1108,ACT_FILE_INFO area1108[2]
+0x018D95D8,24,src/file.c,,area0009,ACT_FILE_INFO area0009[1]
+0x018D95F0,816,src/file.c,,area0109,ACT_FILE_INFO area0109[34]
+0x018D9920,1896,src/file.c,,area0209,ACT_FILE_INFO area0209[79]
+0x018DA088,1296,src/file.c,,area0309,ACT_FILE_INFO area0309[54]
+0x018DA598,2352,src/file.c,,area0409,ACT_FILE_INFO area0409[98]
+0x018DAEC8,1416,src/file.c,,area0509,ACT_FILE_INFO area0509[59]
+0x018DB450,48,src/file.c,,area0609,ACT_FILE_INFO area0609[2]
+0x018DB480,48,src/file.c,,area0709,ACT_FILE_INFO area0709[2]
+0x018DB4B0,48,src/file.c,,area0809,ACT_FILE_INFO area0809[2]
+0x018DB4E0,48,src/file.c,,area0909,ACT_FILE_INFO area0909[2]
+0x018DB510,1176,src/file.c,,area1009,ACT_FILE_INFO area1009[49]
+0x018DB9A8,48,src/file.c,,area1109,ACT_FILE_INFO area1109[2]
+0x018DB9D8,24,src/file.c,,area0010,ACT_FILE_INFO area0010[1]
+0x018DB9F0,24,src/file.c,,area0110,ACT_FILE_INFO area0110[1]
+0x018DBA08,24,src/file.c,,area0210,ACT_FILE_INFO area0210[1]
+0x018DBA20,24,src/file.c,,area0310,ACT_FILE_INFO area0310[1]
+0x018DBA38,24,src/file.c,,area0410,ACT_FILE_INFO area0410[1]
+0x018DBA50,24,src/file.c,,area0510,ACT_FILE_INFO area0510[1]
+0x018DBA68,24,src/file.c,,area0610,ACT_FILE_INFO area0610[1]
+0x018DBA80,24,src/file.c,,area0710,ACT_FILE_INFO area0710[1]
+0x018DBA98,24,src/file.c,,area0810,ACT_FILE_INFO area0810[1]
+0x018DBAB0,24,src/file.c,,area0910,ACT_FILE_INFO area0910[1]
+0x018DBAC8,24,src/file.c,,area1010,ACT_FILE_INFO area1010[1]
+0x018DBAE0,24,src/file.c,,area1110,ACT_FILE_INFO area1110[1]
+0x018DBAF8,528,src/file.c,,area_file,ACT_FILE_INFO *area_file[132]
+0x018DBD10,128,src/omake.c,static,col,sceVu0FVECTOR col[8]
+0x018DBD90,32,src/omake.c,static,bed_back_id,int bed_back_id[8]
+0x018DBDB0,32,src/omake.c,static,bed_id,int bed_id[8]
+0x018DBDD0,32,src/omake.c,static,bed_flg,int bed_flg[8]
+0x018DBDF0,8000,src/omake.c,,rain_wk,RAIN_WK rain_wk
+0x018DDD30,96,src/omake.c,,hexa_vertex,sceVu0FVECTOR hexa_vertex[6]
+0x018DDD90,592,src/omake.c,,ball_vertex,sceVu0FVECTOR ball_vertex[37]
+0x018DDFE0,4000,src/omake.c,,hexa_table,HEXAGRAM hexa_table[50]
+0x018DEF80,2400,src/omake.c,,wkFlowingLight,FLOWING_LIGHT wkFlowingLight[50]
+0x018DF8E0,800,src/omake.c,,bed_menu_work,BED_MENU_WORK bed_menu_work
+0x018DFC00,16224,src/item_table.c,,item_table,ITEM item_table[156]
+0x018E3B60,34,src/kanji_anm.c,static,pattern_obj0,PATTERN_OBJ pattern_obj0[1]
+0x018E3B90,34,src/kanji_anm.c,static,pattern_obj1,PATTERN_OBJ pattern_obj1[1]
+0x018E3BC0,34,src/kanji_anm.c,static,pattern_obj2,PATTERN_OBJ pattern_obj2[1]
+0x018E3BF0,34,src/kanji_anm.c,static,pattern_obj3,PATTERN_OBJ pattern_obj3[1]
+0x018E3C20,34,src/kanji_anm.c,static,pattern_obj4,PATTERN_OBJ pattern_obj4[1]
+0x018E3C50,40,src/kanji_anm.c,static,pattern_table,PATTERN_HEADER pattern_table[5]
+0x018E3C80,4,src/kanji_anm.c,static,anime_timer0,ANIME_TIMER anime_timer0[1]
+0x018E3C90,4,src/kanji_anm.c,static,anime_timer1,ANIME_TIMER anime_timer1[1]
+0x018E3CA0,4,src/kanji_anm.c,static,anime_timer2,ANIME_TIMER anime_timer2[1]
+0x018E3CB0,4,src/kanji_anm.c,static,anime_timer3,ANIME_TIMER anime_timer3[1]
+0x018E3CC0,4,src/kanji_anm.c,static,anime_timer4,ANIME_TIMER anime_timer4[1]
+0x018E3CD0,80,src/kanji_anm.c,static,anime_table,ANIME_HEADER anime_table[5]
+0x018E3D20,44,src/kanji_anm.c,,apd_kanji,APD_DATA apd_kanji
+0x018E3D50,21,src/act_func.c,static,digit,char digit[21]
+0x018E3D68,64,src/act_func.c,,dir_anm_table,int dir_anm_table[16]
+0x018E3DA8,832,src/act_func.c,,action_proc_table,int (*action_proc_table[208])()
+0x018E40E8,32,src/load.c,,system_act_header,SCRIPT_HEADER system_act_header
+0x018E4110,32,src/apd.c,static,tex_flush,u_long tex_flush[4]
+0x018E4130,20480,src/apd.c,,apd_table,APDINFO apd_table[512]
+0x018E9130,964,src/mcard.c,,icon_sys,sceMcIconSys icon_sys
+0x018E94F8,64,src/mcard.c,,mcard,MCARD mcard
+0x018E9538,1600,src/bbs_db.c,,bbs_db,BBS bbs_db[100]
+0x018E9B80,96,disp/core.c,,screen,KK_SCREEN screen
+0x018E9BE0,656,disp/core.c,,view,KK_VIEW view
+0x018E9E70,304,disp/core.c,,light,KK_LIGHT light
+0x018E9FA0,304,disp/core.c,,room_light,KK_LIGHT room_light
+0x018EA0D0,112,disp/core.c,,kkfog,KK_FOG_ALPHA kkfog
+0x018EA140,1152,disp/core.c,,kks,KK_SHADOW kks
+0x018EA5C0,8192,disp/core.c,,apdw_buff,APD_WORK *apdw_buff[2048]
+0x018EC5C0,8192,disp/core.c,,apdw_buff2,APD_WORK *apdw_buff2[2048]
+0x018EE5C0,32,disp/test.c,static,tex_flush,u_long tex_flush[4]
+0x018EE5E0,64,disp/test.c,,p_lit_tex,sceVu0FVECTOR p_lit_tex[4]
+0x018EE620,160,disp/test.c,static,test_gif_list0,u_long test_gif_list0[20]
+0x018EE6C0,240,disp/test.c,,plit_obj,kkVu1TexObj plit_obj
+0x018EE7B0,240,disp/test.c,,sea_obj,kkVu1TexObj sea_obj
+0x018EE8A0,240,disp/test.c,,wet_obj,kkVu1TexObj wet_obj
+0x018EE990,936,disp/effect.c,static,env_table,KK_WEATHER env_table[26]
+0x018EED38,36,disp/effect.c,static,dungeon_env,KK_WEATHER dungeon_env
+0x018EED60,36,disp/effect.c,static,rain_env,KK_WEATHER rain_env
+0x018EED88,36,disp/effect.c,static,thunder_env,KK_WEATHER thunder_env
+0x018EEDB0,36,disp/effect.c,,forest_env,KK_WEATHER forest_env
+0x018EEDE0,528,disp/effect.c,,kke,KK_EFFECT kke
+0x018EEFF0,768,disp/emotion.c,,kk_emo,KK_EMO_DATA kk_emo[24]
+0x018EF2F0,76,disp/emotion.c,,kk_md,KK_MEGA_DEMO kk_md
+0x018EF340,512,disp/emotion.c,,demo_leaf_dat,KK_DEMO_LEAF_DAT demo_leaf_dat[4]
+0x018EF540,192,disp/emotion.c,,kkemo,KK_EMOTION kkemo
+0x018EF600,6240,disp/emotion.c,,demo_leaf,KK_DEMO_LEAF demo_leaf[195]
+0x018F0E60,512,disp/emotion.c,,demo_score,KK_DEMO_SCORE demo_score[32]
+0x018F1060,48,disp/field.c,,sea_blue,KK_WATER sea_blue
+0x018F1090,48,disp/field.c,,river_green,KK_WATER river_green
+0x018F10C0,48,disp/field.c,,lake_pink,KK_WATER lake_pink
+0x018F10F0,48,disp/field.c,,jungle_swamp,KK_WATER jungle_swamp
+0x018F1120,48,disp/field.c,,ent_blue,KK_WATER ent_blue
+0x018F1150,48,disp/field.c,,spa_milk,KK_WATER spa_milk
+0x018F1180,48,disp/field.c,,kumo_kumo,KK_WATER kumo_kumo
+0x018F11B0,128,disp/field.c,,wdir,sceVu0FVECTOR wdir[8]
+0x018F1230,384,disp/field.c,,kksea,KK_APD_LINE kksea[32]
+0x018F13B0,384,disp/field.c,,kkrain,KK_APD_LINE kkrain[32]
+0x018F1530,384,disp/field.c,,kkcloud,KK_APD_LINE kkcloud[32]
+0x018F16B0,34,disp/menu.c,static,pat_obj0,PATTERN_OBJ pat_obj0[1]
+0x018F16D8,34,disp/menu.c,static,pat_obj1,PATTERN_OBJ pat_obj1[1]
+0x018F1700,34,disp/menu.c,static,pat_obj2,PATTERN_OBJ pat_obj2[1]
+0x018F1728,34,disp/menu.c,static,pat_obj3,PATTERN_OBJ pat_obj3[1]
+0x018F1750,34,disp/menu.c,static,pat_obj4,PATTERN_OBJ pat_obj4[1]
+0x018F1778,34,disp/menu.c,static,pat_obj5,PATTERN_OBJ pat_obj5[1]
+0x018F17A0,48,disp/menu.c,static,pat_table,PATTERN_HEADER pat_table[6]
+0x018F17D0,4,disp/menu.c,static,anm_timer0,ANIME_TIMER anm_timer0[1]
+0x018F17D8,4,disp/menu.c,static,anm_timer1,ANIME_TIMER anm_timer1[1]
+0x018F17E0,4,disp/menu.c,static,anm_timer2,ANIME_TIMER anm_timer2[1]
+0x018F17E8,4,disp/menu.c,static,anm_timer3,ANIME_TIMER anm_timer3[1]
+0x018F17F0,4,disp/menu.c,static,anm_timer4,ANIME_TIMER anm_timer4[1]
+0x018F17F8,4,disp/menu.c,static,anm_timer5,ANIME_TIMER anm_timer5[1]
+0x018F1800,96,disp/menu.c,static,anm_table,ANIME_HEADER anm_table[6]
+0x018F1860,44,disp/menu.c,,apd_bbs,APD_DATA apd_bbs
+0x018F1890,600,disp/menu.c,,kkgod,KK_BBS_GOD kkgod[50]
+0x018F1AF0,256,disp/menu.c,static,menu_gif_list0,u_long menu_gif_list0[32]
+0x018F1BF0,192,disp/menu.c,static,menu_gif_list1,u_long menu_gif_list1[24]
+0x018F1CB0,36,disp/menu.c,static,cur_part,KK_BBS_CLOUD_PART cur_part[9]
+0x018F1CD8,44,disp/menu.c,static,cloud_part00,KK_BBS_CLOUD_PART cloud_part00[11]
+0x018F1D08,36,disp/menu.c,static,cloud_part01,KK_BBS_CLOUD_PART cloud_part01[9]
+0x018F1D30,44,disp/menu.c,static,cloud_part02,KK_BBS_CLOUD_PART cloud_part02[11]
+0x018F1D60,48,disp/menu.c,static,cloud_part03,KK_BBS_CLOUD_PART cloud_part03[12]
+0x018F1D90,44,disp/menu.c,static,cloud_part04,KK_BBS_CLOUD_PART cloud_part04[11]
+0x018F1DC0,40,disp/menu.c,static,cloud_part05,KK_BBS_CLOUD_PART cloud_part05[10]
+0x018F1DE8,48,disp/menu.c,static,cloud_part06,KK_BBS_CLOUD_PART cloud_part06[12]
+0x018F1E18,32,disp/menu.c,static,cloud_part07,KK_BBS_CLOUD_PART cloud_part07[8]
+0x018F1E38,32,disp/menu.c,static,cloud_part08,KK_BBS_CLOUD_PART cloud_part08[8]
+0x018F1E58,32,disp/menu.c,static,cloud_part09,KK_BBS_CLOUD_PART cloud_part09[8]
+0x018F1E78,28,disp/menu.c,static,cloud_part10,KK_BBS_CLOUD_PART cloud_part10[7]
+0x018F1E98,40,disp/menu.c,static,cloud_part11,KK_BBS_CLOUD_PART cloud_part11[10]
+0x018F1EC0,40,disp/menu.c,static,cloud_part12,KK_BBS_CLOUD_PART cloud_part12[10]
+0x018F1EE8,36,disp/menu.c,static,cloud_part13,KK_BBS_CLOUD_PART cloud_part13[9]
+0x018F1F10,36,disp/menu.c,static,cloud_part14,KK_BBS_CLOUD_PART cloud_part14[9]
+0x018F1F38,36,disp/menu.c,static,cloud_part15,KK_BBS_CLOUD_PART cloud_part15[9]
+0x018F1F60,28,disp/menu.c,static,cloud_part16,KK_BBS_CLOUD_PART cloud_part16[7]
+0x018F1F80,32,disp/menu.c,static,cloud_part17,KK_BBS_CLOUD_PART cloud_part17[8]
+0x018F1FA0,32,disp/menu.c,static,cloud_part18,KK_BBS_CLOUD_PART cloud_part18[8]
+0x018F1FC0,32,disp/menu.c,static,cloud_part19,KK_BBS_CLOUD_PART cloud_part19[8]
+0x018F1FE0,32,disp/menu.c,static,cloud_part20,KK_BBS_CLOUD_PART cloud_part20[8]
+0x018F2000,40,disp/menu.c,static,cloud_part21,KK_BBS_CLOUD_PART cloud_part21[10]
+0x018F2028,36,disp/menu.c,static,cloud_part22,KK_BBS_CLOUD_PART cloud_part22[9]
+0x018F2050,40,disp/menu.c,static,cloud_part23,KK_BBS_CLOUD_PART cloud_part23[10]
+0x018F2078,192,disp/menu.c,static,cloud,KK_BBS_CLOUD cloud[24]
+0x018F2140,288,disp/menu.c,static,bbs_gif_list0,u_long bbs_gif_list0[36]
+0x018F2260,304,disp/menu.c,,kk_menu,KK_MENU kk_menu
+0x018F2390,252,disp/menu.c,,kk_bbs,KK_BBS kk_bbs
+0x018F2490,98304,disp/menu.c,,map_work,char map_work[98304]
+0x0190A490,256,disp/gauge.c,,kkg,KK_GAUGE kkg
+0x0190A590,368,disp/gauge.c,,kk_lm,KK_LETTER_MENU kk_lm
+0x0190A700,496,disp/particle.c,,spot_vu1,kkSpotLightDmaPacket spot_vu1
+0x0190A8F0,128,disp/particle.c,,ray_vu1,kkRayDmaPacket ray_vu1
+0x0190A970,144,disp/particle.c,,rain_vu1,kkRainDmaPacket rain_vu1
+0x0190AA00,192,disp/particle.c,,tex_env,kkVu1TexEnvPacket tex_env
+0x0190AAC0,48,src/title.c,,init_packet,u_long init_packet[6]
+0x0190AAF0,112,src/title.c,,tex_packet,u_long tex_packet[14]
+0x0190AB60,240,src/letter_menu.c,,letter_menu,u_char *letter_menu[12][5]
+0x0190AC50,32,src/letter_menu.c,,zone_name,char *zone_name[8]
+0x0190AC70,24,src/letter_menu.c,,mcard_msg00,char *mcard_msg00[6]
+0x0190AC88,12,src/letter_menu.c,,mcard_msg01,char *mcard_msg01[3]
+0x0190AC98,16,src/letter_menu.c,,mcard_msg02,char *mcard_msg02[4]
+0x0190ACA8,24,src/letter_menu.c,,mcard_msg03,char *mcard_msg03[6]
+0x0190ACC0,20,src/letter_menu.c,,mcard_msg04,char *mcard_msg04[5]
+0x0190ACD8,16,src/letter_menu.c,,mcard_msg05,char *mcard_msg05[4]
+0x0190ACE8,8,src/letter_menu.c,,mcard_msg06,char *mcard_msg06[2]
+0x0190ACF0,24,src/letter_menu.c,,mcard_msg07,char *mcard_msg07[6]
+0x0190AD08,20,src/letter_menu.c,,mcard_msg08,char *mcard_msg08[5]
+0x0190AD20,24,src/letter_menu.c,,mcard_msg09,char *mcard_msg09[6]
+0x0190AD38,8,src/letter_menu.c,,mcard_msg10,char *mcard_msg10[2]
+0x0190AD40,24,src/letter_menu.c,,mcard_msg11,char *mcard_msg11[6]
+0x0190AD58,89712,src/icon.c,,icon_data,u_char icon_data[89712]
+0x01920BC8,4113,src/decode.c,,text,unsigned char text[4113]
+0x01921BE0,64,lib/disp_font.c,static,fnt_init_pkt,u_long fnt_init_pkt[8]
+0x01921C20,112,lib/disp_font.c,static,fnt_packet,u_long fnt_packet[14]
+0x01921C90,112,lib/disp_font.c,static,test_ascii,u_long test_ascii[14]
+0x01921D00,1024,lib/disp_font.c,,fnt_clut,u_int fnt_clut[256]
+0x01922100,16384,lib/ascii_font.c,,ascii_font,u_char ascii_font[16384]
+0x01926350,184,kjsys/kj_sdat.c,static,Sleep_Data_0,SLEEP_EVT_DATA Sleep_Data_0
+0x01926408,184,kjsys/kj_sdat.c,static,Sleep_Data_1,SLEEP_EVT_DATA Sleep_Data_1
+0x019264C0,184,kjsys/kj_sdat.c,static,Sleep_Data_2,SLEEP_EVT_DATA Sleep_Data_2
+0x01926578,12,kjsys/kj_sdat.c,,Sleep_Data,SLEEP_EVT_DATA *Sleep_Data[3]
+0x01926588,48,kjsys/kj_dat.c,static,Manpuku_Eff_0,EFF_PARAM_2 Manpuku_Eff_0
+0x019265B8,40,kjsys/kj_dat.c,static,Manpuku_Eff_1,EFF_PARAM_1 Manpuku_Eff_1
+0x019265E0,8,kjsys/kj_dat.c,static,Manpuku_Eff_Tbl,void *Manpuku_Eff_Tbl[2]
+0x019265E8,68,kjsys/kj_dat.c,,Manpuku_Data,KJ_DATA Manpuku_Data
+0x01926630,40,kjsys/kj_dat.c,static,Suimin_Eff_0,EFF_PARAM_1 Suimin_Eff_0
+0x01926658,4,kjsys/kj_dat.c,static,Suimin_Eff_Tbl,void *Suimin_Eff_Tbl[1]
+0x01926660,68,kjsys/kj_dat.c,,Suimin_Data,KJ_DATA Suimin_Data
+0x019266A8,48,kjsys/kj_dat.c,static,Aji_Eff_0,EFF_PARAM_2 Aji_Eff_0
+0x019266D8,4,kjsys/kj_dat.c,static,Aji_Eff_Tbl,void *Aji_Eff_Tbl[1]
+0x019266E0,68,kjsys/kj_dat.c,,Aji_Data,KJ_DATA Aji_Data
+0x01926728,68,kjsys/kj_dat.c,,Ondo_Data,KJ_DATA Ondo_Data
+0x01926728,0,kjsys/kj_dat.c,static,Ondo_Eff_Tbl,void *Ondo_Eff_Tbl[]
+0x01926770,68,kjsys/kj_dat.c,,Kirei_Data,KJ_DATA Kirei_Data
+0x01926770,0,kjsys/kj_dat.c,static,Kirei_Eff_Tbl,void *Kirei_Eff_Tbl[]
+0x019267B8,32,kjsys/kj_dat.c,static,Kakkoii_Eff_0,EFF_PARAM_0 Kakkoii_Eff_0
+0x019267D8,4,kjsys/kj_dat.c,static,Kakkoii_Eff_Tbl,void *Kakkoii_Eff_Tbl[1]
+0x019267E0,68,kjsys/kj_dat.c,,Kakkoii_Data,KJ_DATA Kakkoii_Data
+0x01926828,32,kjsys/kj_dat.c,static,Tanoshii_Eff_0,EFF_PARAM_0 Tanoshii_Eff_0
+0x01926848,4,kjsys/kj_dat.c,static,Tanoshii_Eff_Tbl,void *Tanoshii_Eff_Tbl[1]
+0x01926850,68,kjsys/kj_dat.c,,Tanoshii_Data,KJ_DATA Tanoshii_Data
+0x01926898,68,kjsys/kj_dat.c,,Kawaiso_Data,KJ_DATA Kawaiso_Data
+0x01926898,0,kjsys/kj_dat.c,static,Kawaiso_Eff_Tbl,void *Kawaiso_Eff_Tbl[]
+0x019268E0,68,kjsys/kj_dat.c,,Hazukashii_Data,KJ_DATA Hazukashii_Data
+0x019268E0,0,kjsys/kj_dat.c,static,Hazukashii_Eff_Tbl,void *Hazukashii_Eff_Tbl[]
+0x01926928,68,kjsys/kj_dat.c,,Sabishii_Data,KJ_DATA Sabishii_Data
+0x01926928,0,kjsys/kj_dat.c,static,Sabishii_Eff_Tbl,void *Sabishii_Eff_Tbl[]
+0x01926970,32,kjsys/kj_dat.c,static,Kanashii_Eff_0,EFF_PARAM_0 Kanashii_Eff_0
+0x01926990,4,kjsys/kj_dat.c,static,Kanashii_Eff_Tbl,void *Kanashii_Eff_Tbl[1]
+0x01926998,68,kjsys/kj_dat.c,,Kanashii_Data,KJ_DATA Kanashii_Data
+0x019269E0,68,kjsys/kj_dat.c,,Kimigawarui_Data,KJ_DATA Kimigawarui_Data
+0x019269E0,0,kjsys/kj_dat.c,static,Kimigawarui_Eff_Tbl,void *Kimigawarui_Eff_Tbl[]
+0x01926A28,68,kjsys/kj_dat.c,,Fuan_Data,KJ_DATA Fuan_Data
+0x01926A28,0,kjsys/kj_dat.c,static,Fuan_Eff_Tbl,void *Fuan_Eff_Tbl[]
+0x01926A70,68,kjsys/kj_dat.c,,Kowai_Data,KJ_DATA Kowai_Data
+0x01926A70,0,kjsys/kj_dat.c,static,Kowai_Eff_Tbl,void *Kowai_Eff_Tbl[]
+0x01926AB8,68,kjsys/kj_dat.c,,Iraira_Data,KJ_DATA Iraira_Data
+0x01926AB8,0,kjsys/kj_dat.c,static,Iraira_Eff_Tbl,void *Iraira_Eff_Tbl[]
+0x01926B00,68,kjsys/kj_dat.c,,Kuyashii_Data,KJ_DATA Kuyashii_Data
+0x01926B00,0,kjsys/kj_dat.c,static,Kuyashii_Eff_Tbl,void *Kuyashii_Eff_Tbl[]
+0x01926B48,68,kjsys/kj_dat.c,,Wakaranai_Data,KJ_DATA Wakaranai_Data
+0x01926B48,0,kjsys/kj_dat.c,static,Wakaranai_Eff_Tbl,void *Wakaranai_Eff_Tbl[]
+0x01926B90,32,kjsys/kj_dat.c,static,Kimochiwarui_Eff_0,EFF_PARAM_0 Kimochiwarui_Eff_0
+0x01926BB0,4,kjsys/kj_dat.c,static,Kimochiwarui_Eff_Tbl,void *Kimochiwarui_Eff_Tbl[1]
+0x01926BB8,68,kjsys/kj_dat.c,,Kimochiwarui_Data,KJ_DATA Kimochiwarui_Data
+0x01926C00,68,kjsys/kj_dat.c,,Kusai_Data,KJ_DATA Kusai_Data
+0x01926C00,0,kjsys/kj_dat.c,static,Kusai_Eff_Tbl,void *Kusai_Eff_Tbl[]
+0x01926C48,68,kjsys/kj_dat.c,,Kayui_Data,KJ_DATA Kayui_Data
+0x01926C48,0,kjsys/kj_dat.c,static,Kayui_Eff_Tbl,void *Kayui_Eff_Tbl[]
+0x01926C90,68,kjsys/kj_dat.c,,Itai_Data,KJ_DATA Itai_Data
+0x01926C90,0,kjsys/kj_dat.c,static,Itai_Eff_Tbl,void *Itai_Eff_Tbl[]
+0x01926CD8,68,kjsys/kj_dat.c,,Life_Data,KJ_DATA Life_Data
+0x01926CD8,0,kjsys/kj_dat.c,static,Life_Eff_Tbl,void *Life_Eff_Tbl[]
+0x01926D20,68,kjsys/kj_dat.c,,Samui_Data,KJ_DATA Samui_Data
+0x01926D20,0,kjsys/kj_dat.c,static,Samui_Eff_Tbl,void *Samui_Eff_Tbl[]
+0x01926D68,64,sound/ee/sd_main.c,,sbk_work,SBK_WORK *sbk_work[16]
+0x01926DA8,32,sound/ee/sd_main.c,,SDCD,int SDCD[8]
+0x01926DC8,128,sound/ee/sd_voice.c,,VoiceList,VoiceData VoiceList[4]
+0x01926E48,32,sound/ee/sd_emo.c,static,StepFunc,void *StepFunc[8]
+0x01926E68,40,sound/ee/sd_emo.c,static,gEmoBgmTable,u_char gEmoBgmTable[10][4]
+0x01926E90,96,sound/ee/sd_emo.c,static,gJingleTable,int gJingleTable[24]
+0x01926EF0,24,sound/ee/sd_mms.c,,_mms_work,MMS_WORK _mms_work
+0x01926F08,256,sound/ee/sd_cds.c,,_cds_work,CDS_WORK _cds_work
+0x01927008,16,sound/ee/sd_emodat.c,static,_ent_lv4,unsigned char _ent_lv4[16]
+0x01927018,16,sound/ee/sd_emodat.c,static,_ent_lv3,unsigned char _ent_lv3[16]
+0x01927028,16,sound/ee/sd_emodat.c,static,_ent_lv2,unsigned char _ent_lv2[16]
+0x01927038,16,sound/ee/sd_emodat.c,static,_ent_lv1,unsigned char _ent_lv1[16]
+0x01927048,16,sound/ee/sd_emodat.c,static,_ent_lv_1,unsigned char _ent_lv_1[16]
+0x01927058,16,sound/ee/sd_emodat.c,static,_ent_lv_2,unsigned char _ent_lv_2[16]
+0x01927068,16,sound/ee/sd_emodat.c,static,_ent_lv_3,unsigned char _ent_lv_3[16]
+0x01927078,16,sound/ee/sd_emodat.c,static,_ent_lv_4,unsigned char _ent_lv_4[16]
+0x01927088,16,sound/ee/sd_emodat.c,static,_ent_lv_5,unsigned char _ent_lv_5[16]
+0x01927098,56,sound/ee/sd_emodat.c,static,_ent,unsigned char *_ent[14]
+0x019270D0,16,sound/ee/sd_emodat.c,static,_iseki_lv4,unsigned char _iseki_lv4[16]
+0x019270E0,16,sound/ee/sd_emodat.c,static,_iseki_lv3,unsigned char _iseki_lv3[16]
+0x019270F0,16,sound/ee/sd_emodat.c,static,_iseki_lv2,unsigned char _iseki_lv2[16]
+0x01927100,16,sound/ee/sd_emodat.c,static,_iseki_lv1,unsigned char _iseki_lv1[16]
+0x01927110,16,sound/ee/sd_emodat.c,static,_iseki_lv_1,unsigned char _iseki_lv_1[16]
+0x01927120,16,sound/ee/sd_emodat.c,static,_iseki_lv_2,unsigned char _iseki_lv_2[16]
+0x01927130,16,sound/ee/sd_emodat.c,static,_iseki_lv_3,unsigned char _iseki_lv_3[16]
+0x01927140,16,sound/ee/sd_emodat.c,static,_iseki_lv_4,unsigned char _iseki_lv_4[16]
+0x01927150,16,sound/ee/sd_emodat.c,static,_iseki_lv_5,unsigned char _iseki_lv_5[16]
+0x01927160,56,sound/ee/sd_emodat.c,static,_iseki,unsigned char *_iseki[14]
+0x01927198,16,sound/ee/sd_emodat.c,static,_fancy_lv4,unsigned char _fancy_lv4[16]
+0x019271A8,16,sound/ee/sd_emodat.c,static,_fancy_lv3,unsigned char _fancy_lv3[16]
+0x019271B8,16,sound/ee/sd_emodat.c,static,_fancy_lv2,unsigned char _fancy_lv2[16]
+0x019271C8,16,sound/ee/sd_emodat.c,static,_fancy_lv1,unsigned char _fancy_lv1[16]
+0x019271D8,16,sound/ee/sd_emodat.c,static,_fancy_lv_1,unsigned char _fancy_lv_1[16]
+0x019271E8,16,sound/ee/sd_emodat.c,static,_fancy_lv_2,unsigned char _fancy_lv_2[16]
+0x019271F8,16,sound/ee/sd_emodat.c,static,_fancy_lv_3,unsigned char _fancy_lv_3[16]
+0x01927208,16,sound/ee/sd_emodat.c,static,_fancy_lv_4,unsigned char _fancy_lv_4[16]
+0x01927218,16,sound/ee/sd_emodat.c,static,_fancy_lv_5,unsigned char _fancy_lv_5[16]
+0x01927228,56,sound/ee/sd_emodat.c,static,_fancy,unsigned char *_fancy[14]
+0x01927260,16,sound/ee/sd_emodat.c,static,_mori_lv4,unsigned char _mori_lv4[16]
+0x01927270,16,sound/ee/sd_emodat.c,static,_mori_lv3,unsigned char _mori_lv3[16]
+0x01927280,16,sound/ee/sd_emodat.c,static,_mori_lv2,unsigned char _mori_lv2[16]
+0x01927290,16,sound/ee/sd_emodat.c,static,_mori_lv1,unsigned char _mori_lv1[16]
+0x019272A0,16,sound/ee/sd_emodat.c,static,_mori_lv_1,unsigned char _mori_lv_1[16]
+0x019272B0,16,sound/ee/sd_emodat.c,static,_mori_lv_2,unsigned char _mori_lv_2[16]
+0x019272C0,16,sound/ee/sd_emodat.c,static,_mori_lv_3,unsigned char _mori_lv_3[16]
+0x019272D0,16,sound/ee/sd_emodat.c,static,_mori_lv_4,unsigned char _mori_lv_4[16]
+0x019272E0,16,sound/ee/sd_emodat.c,static,_mori_lv_5,unsigned char _mori_lv_5[16]
+0x019272F0,56,sound/ee/sd_emodat.c,static,_mori,unsigned char *_mori[14]
+0x01927328,16,sound/ee/sd_emodat.c,static,_jangle_lv4,unsigned char _jangle_lv4[16]
+0x01927338,16,sound/ee/sd_emodat.c,static,_jangle_lv3,unsigned char _jangle_lv3[16]
+0x01927348,16,sound/ee/sd_emodat.c,static,_jangle_lv2,unsigned char _jangle_lv2[16]
+0x01927358,16,sound/ee/sd_emodat.c,static,_jangle_lv1,unsigned char _jangle_lv1[16]
+0x01927368,16,sound/ee/sd_emodat.c,static,_jangle_lv_1,unsigned char _jangle_lv_1[16]
+0x01927378,16,sound/ee/sd_emodat.c,static,_jangle_lv_2,unsigned char _jangle_lv_2[16]
+0x01927388,16,sound/ee/sd_emodat.c,static,_jangle_lv_3,unsigned char _jangle_lv_3[16]
+0x01927398,16,sound/ee/sd_emodat.c,static,_jangle_lv_4,unsigned char _jangle_lv_4[16]
+0x019273A8,16,sound/ee/sd_emodat.c,static,_jangle_lv_5,unsigned char _jangle_lv_5[16]
+0x019273B8,56,sound/ee/sd_emodat.c,static,_jangle,unsigned char *_jangle[14]
+0x019273F0,16,sound/ee/sd_emodat.c,static,_arechi_lv4,unsigned char _arechi_lv4[16]
+0x01927400,16,sound/ee/sd_emodat.c,static,_arechi_lv3,unsigned char _arechi_lv3[16]
+0x01927410,16,sound/ee/sd_emodat.c,static,_arechi_lv2,unsigned char _arechi_lv2[16]
+0x01927420,16,sound/ee/sd_emodat.c,static,_arechi_lv1,unsigned char _arechi_lv1[16]
+0x01927430,16,sound/ee/sd_emodat.c,static,_arechi_lv_1,unsigned char _arechi_lv_1[16]
+0x01927440,16,sound/ee/sd_emodat.c,static,_arechi_lv_2,unsigned char _arechi_lv_2[16]
+0x01927450,16,sound/ee/sd_emodat.c,static,_arechi_lv_3,unsigned char _arechi_lv_3[16]
+0x01927460,16,sound/ee/sd_emodat.c,static,_arechi_lv_4,unsigned char _arechi_lv_4[16]
+0x01927470,16,sound/ee/sd_emodat.c,static,_arechi_lv_5,unsigned char _arechi_lv_5[16]
+0x01927480,56,sound/ee/sd_emodat.c,static,_arechi,unsigned char *_arechi[14]
+0x019274B8,16,sound/ee/sd_emodat.c,static,_lonly_lv4,unsigned char _lonly_lv4[16]
+0x019274C8,16,sound/ee/sd_emodat.c,static,_lonly_lv3,unsigned char _lonly_lv3[16]
+0x019274D8,16,sound/ee/sd_emodat.c,static,_lonly_lv2,unsigned char _lonly_lv2[16]
+0x019274E8,16,sound/ee/sd_emodat.c,static,_lonly_lv1,unsigned char _lonly_lv1[16]
+0x019274F8,16,sound/ee/sd_emodat.c,static,_lonly_lv_1,unsigned char _lonly_lv_1[16]
+0x01927508,16,sound/ee/sd_emodat.c,static,_lonly_lv_2,unsigned char _lonly_lv_2[16]
+0x01927518,16,sound/ee/sd_emodat.c,static,_lonly_lv_3,unsigned char _lonly_lv_3[16]
+0x01927528,16,sound/ee/sd_emodat.c,static,_lonly_lv_4,unsigned char _lonly_lv_4[16]
+0x01927538,16,sound/ee/sd_emodat.c,static,_lonly_lv_5,unsigned char _lonly_lv_5[16]
+0x01927548,56,sound/ee/sd_emodat.c,static,_lonly,unsigned char *_lonly[14]
+0x01927580,16,sound/ee/sd_emodat.c,static,_yama_lv4,unsigned char _yama_lv4[16]
+0x01927590,16,sound/ee/sd_emodat.c,static,_yama_lv3,unsigned char _yama_lv3[16]
+0x019275A0,16,sound/ee/sd_emodat.c,static,_yama_lv2,unsigned char _yama_lv2[16]
+0x019275B0,16,sound/ee/sd_emodat.c,static,_yama_lv1,unsigned char _yama_lv1[16]
+0x019275C0,16,sound/ee/sd_emodat.c,static,_yama_lv_1,unsigned char _yama_lv_1[16]
+0x019275D0,16,sound/ee/sd_emodat.c,static,_yama_lv_2,unsigned char _yama_lv_2[16]
+0x019275E0,16,sound/ee/sd_emodat.c,static,_yama_lv_3,unsigned char _yama_lv_3[16]
+0x019275F0,16,sound/ee/sd_emodat.c,static,_yama_lv_4,unsigned char _yama_lv_4[16]
+0x01927600,16,sound/ee/sd_emodat.c,static,_yama_lv_5,unsigned char _yama_lv_5[16]
+0x01927610,56,sound/ee/sd_emodat.c,static,_yama,unsigned char *_yama[14]
+0x01927648,16,sound/ee/sd_emodat.c,static,_more_lv4,unsigned char _more_lv4[16]
+0x01927658,16,sound/ee/sd_emodat.c,static,_more_lv3,unsigned char _more_lv3[16]
+0x01927668,16,sound/ee/sd_emodat.c,static,_more_lv2,unsigned char _more_lv2[16]
+0x01927678,16,sound/ee/sd_emodat.c,static,_more_lv1,unsigned char _more_lv1[16]
+0x01927688,16,sound/ee/sd_emodat.c,static,_more_lv_1,unsigned char _more_lv_1[16]
+0x01927698,16,sound/ee/sd_emodat.c,static,_more_lv_2,unsigned char _more_lv_2[16]
+0x019276A8,16,sound/ee/sd_emodat.c,static,_more_lv_3,unsigned char _more_lv_3[16]
+0x019276B8,16,sound/ee/sd_emodat.c,static,_more_lv_4,unsigned char _more_lv_4[16]
+0x019276C8,16,sound/ee/sd_emodat.c,static,_more_lv_5,unsigned char _more_lv_5[16]
+0x019276D8,56,sound/ee/sd_emodat.c,static,_more,unsigned char *_more[14]
+0x01927710,44,sound/ee/sd_emodat.c,,emo_ch,unsigned char **emo_ch[11]
+0x0192EF20,0,kjsys/kj_dat.c,,kj_data_name,const char kj_data_name[]
+0x01932408,4,src/main.c,,peak,int peak
+0x01932418,4,src/main.c,,odev,int odev
+0x0193241C,4,src/main.c,,fr,int fr
+0x01932420,4,src/main.c,,timer,int timer
+0x01932424,4,src/main.c,,sys_task,TASK *sys_task
+0x01932428,4,src/main.c,,dmaToSpr,sceDmaChan *dmaToSpr
+0x0193242C,4,src/main.c,,dmaFromSpr,sceDmaChan *dmaFromSpr
+0x01932430,4,src/main.c,,ab,u_int ab
+0x01932438,4,src/game.c,,pGameWork,GAME_WORK *pGameWork
+0x01932440,8,src/game.c,,local_buffer,u_int local_buffer[2]
+0x01932458,8,src/game.c,static,menu0,DEBUG_MENU menu0
+0x019324C8,4,src/game.c,,actor_debug_flg,int actor_debug_flg
+0x019324CC,4,src/game.c,,reset_start,int reset_start
+0x019324D0,4,src/game.c,,bSaveFlg,BOOL bSaveFlg
+0x019324D4,4,src/game.c,,now_loading_task,TASK *now_loading_task
+0x019324D8,4,src/game.c,,dmaGif,sceDmaChan *dmaGif
+0x019324DC,4,src/game.c,,sub_task,TASK *sub_task
+0x019324E0,4,src/game.c,,area_change_task,TASK *area_change_task
+0x01932500,4,src/util.c,,fCdBusy,int fCdBusy
+0x01932508,4,src/actor.c,,player_action_mode,int player_action_mode
+0x01932520,4,src/actor.c,static,pad_flg,u_int pad_flg
+0x01932524,4,src/actor.c,,pPlCtrl,PLAYER_CONTROL *pPlCtrl
+0x01932530,4,src/actor.c,,active_actor,ACTOR *active_actor
+0x01932548,4,src/omake.c,,wkBedMenu,BED_MENU_WORK *wkBedMenu
+0x01932558,4,src/omake.c,,splash_timer,int splash_timer
+0x0193255C,4,src/omake.c,,scr_pause_mode,int scr_pause_mode
+0x01932560,4,src/act_func.c,static,unique_id,int unique_id
+0x0193257C,4,src/act_func.c,static,disp_message_task,TASK *disp_message_task
+0x01932598,8,src/load.c,,local_apd_addr,u_int local_apd_addr[2]
+0x019325A0,4,src/load.c,,active_buffer,int active_buffer
+0x019325A4,4,src/load.c,,flg_change,int flg_change
+0x019325A8,4,src/memory.c,,otk_heap,u_int otk_heap
+0x019325B0,4,src/apd.c,static,apd_sema,int apd_sema
+0x01932608,4,disp/core.c,,dmaGIF,sceDmaChan *dmaGIF
+0x0193260C,4,disp/core.c,,kkf,KK_FIELD *kkf
+0x01932610,4,disp/core.c,,apdw_max,int apdw_max
+0x01932614,4,disp/core.c,,apdw_max2,int apdw_max2
+0x01932618,4,disp/kohji.c,static,r_next,u_int r_next
+0x01932628,4,disp/effect.c,static,r_next,u_int r_next
+0x0193262C,4,disp/effect.c,static,rot,float rot
+0x01932630,4,disp/effect.c,static,nnn,float nnn
+0x01932634,4,disp/effect.c,static,vvv,int vvv
+0x01932638,4,disp/effect.c,,rain_level,int rain_level
+0x01932640,4,disp/emotion.c,static,r_next,u_int r_next
+0x01932698,4,disp/emotion.c,static,shake_cnt,float shake_cnt
+0x0193269C,4,disp/emotion.c,static,rot,float rot
+0x019326A8,4,disp/emotion.c,,demo_leaf_flg,int demo_leaf_flg
+0x019326B8,4,disp/field.c,static,r_next,u_int r_next
+0x019326BC,4,disp/field.c,static,water_cnt,int water_cnt
+0x019326C8,4,disp/menu.c,static,r_next,u_int r_next
+0x019326D8,8,disp/menu.c,static,cur_cloud,KK_BBS_CLOUD cur_cloud
+0x019326E0,4,disp/gauge.c,static,r_next,u_int r_next
+0x019326E8,4,disp/particle.c,static,r_next,u_int r_next
+0x019326F8,4,disp/lhaps2.c,static,left,u_short *left
+0x019326FC,4,disp/lhaps2.c,static,right,u_short *right
+0x01932700,4,disp/lhaps2.c,static,c_len,u_char *c_len
+0x01932704,4,disp/lhaps2.c,static,pt_len,u_char *pt_len
+0x01932708,4,disp/lhaps2.c,static,c_table,u_short *c_table
+0x0193270C,4,disp/lhaps2.c,static,pt_table,u_short *pt_table
+0x01932710,4,src/title.c,static,tex_adrs,u_int tex_adrs
+0x01932714,4,src/title.c,,title_mode,int title_mode
+0x01932728,4,src/letter_menu.c,,load_confirm,char *load_confirm
+0x01932740,4,lib/disp_font.c,,print_flg,int print_flg
+0x01932744,4,lib/debug_malloc.c,static,malloc_cnt,int malloc_cnt
+0x01932748,4,lib/debug_malloc.c,,exo_heap_top,int exo_heap_top
+0x0193274C,4,lib/debug_malloc.c,,sce_heap_top,int sce_heap_top
+0x01932818,4,sound/ee/sd_main.c,,seq_bank,SEQ_BANK *seq_bank
+0x0193281C,4,sound/ee/sd_main.c,,sd_work,SD_WORK *sd_work
+0x01932820,4,sound/ee/sd_main.c,,gRpcHD,RPC_CALL_HEAD *gRpcHD
+0x01932824,4,sound/ee/sd_main.c,,gRpcDT,RPC_CALL_DATA *gRpcDT
+0x01932828,4,sound/ee/sd_main.c,,gSender,ACTOR *gSender
+0x0193282C,4,sound/ee/sd_main.c,,gConsol,int gConsol
+0x01932830,4,sound/ee/sd_file.c,static,gJSbkFullName,char *gJSbkFullName
+0x01932834,4,sound/ee/sd_file.c,static,gZSbkFullName,char *gZSbkFullName
+0x01932838,4,sound/ee/sd_file.c,static,gAseSbkFullName,char ***gAseSbkFullName
+0x0193283C,4,sound/ee/sd_file.c,static,gResetFirst,int gResetFirst
+0x01932848,4,sound/ee/sd_file.c,,file_work,FILE_WORK *file_work
+0x0193284C,4,sound/ee/sd_file.c,,sys_dt,SYS_DATA *sys_dt
+0x01932850,4,sound/ee/sd_file.c,,r_work,READ_WORK *r_work
+0x0193286C,4,sound/ee/sd_emo.c,,emo_work,EMO_WORK *emo_work
+0x01932870,4,sound/ee/sd_mms.c,,mms_work,MMS_WORK *mms_work
+0x01932874,4,sound/ee/sd_cds.c,,cds_work,CDS_WORK *cds_work
+0x01932900,4,src/main.c,static,cnt,int cnt
+0x01932904,2,src/main.c,static,lang,unsigned short lang
+0x01932906,2,src/main.c,static,aspect,unsigned short aspect
+0x01932908,2,src/main.c,static,playmode,unsigned short playmode
+0x0193290A,2,src/main.c,static,to_inactive,unsigned short to_inactive
+0x0193290C,2,src/main.c,static,to_gameplay,unsigned short to_gameplay
+0x0193290E,2,src/main.c,static,mediatype,unsigned short mediatype
+0x01932910,4,src/game.c,static,pActor,ACTOR *pActor
+0x01932914,4,src/game.c,static,x,int x
+0x01932918,4,src/game.c,static,z,int z
+0x0193291C,4,src/game.c,static,sw,int sw
+0x01932920,4,src/game.c,static,timer,int timer
+0x01932924,4,src/game.c,static,task,TASK *task
+0x01932928,4,src/game.c,static,text,TEXT_MESSAGE *text
+0x0193292C,4,src/game.c,static,yn,TEXT_MESSAGE *yn
+0x01932930,4,src/game.c,static,caution,TEXT_MESSAGE *caution
+0x01932934,4,src/game.c,static,select,int select
+0x01932938,4,src/game.c,static,alpha,float alpha
+0x0193293C,4,src/game.c,static,pActor,ACTOR *pActor
+0x01932940,4,src/game.c,static,DispTask,TASK *DispTask
+0x01932944,4,src/game.c,static,task,TASK *task
+0x01932948,4,src/game.c,static,timer,int timer
+0x0193294C,4,src/game.c,static,bFlip,int bFlip
+0x01932950,4,src/game.c,static,proc,int (*proc)()
+0x01932954,4,src/game.c,static,mode,int mode
+0x01932958,4,src/game.c,static,actor_debug_mode,int actor_debug_mode
+0x0193295C,4,src/game.c,static,fScreenPause,int fScreenPause
+0x01932960,4,src/game.c,static,cursor,int cursor
+0x01932968,4,src/util.c,static,top_sector,u_int top_sector
+0x01932970,8,src/util.c,static,gsFontTex,GSTEXINFO gsFontTex
+0x01932978,4,src/util.c,static,cd_mode,sceCdRMode cd_mode
+0x0193297C,4,src/actor.c,static,ang,float ang
+0x01932980,4,src/actor.c,static,at_pid,int at_pid
+0x01932984,4,src/actor.c,static,aid,int aid
+0x01932988,4,src/actor.c,static,actor_cnt,int actor_cnt
+0x0193298C,4,src/actor.c,static,at_num,int at_num
+0x01932990,4,src/omake.c,static,alpha,float alpha
+0x01932994,4,src/omake.c,static,d,sceDmaChan *d
+0x01932998,4,src/omake.c,static,alpha,float alpha
+0x0193299C,4,src/omake.c,static,rot,float rot
+0x019329A0,4,src/omake.c,static,d_rot,float d_rot
+0x019329A4,4,src/omake.c,static,eff_now,float eff_now
+0x019329A8,4,src/omake.c,static,timer,int timer
+0x019329AC,4,src/omake.c,static,d,sceDmaChan *d
+0x019329B0,4,src/omake.c,static,alpha,float alpha
+0x019329B4,4,src/omake.c,static,c,int c
+0x019329B8,4,src/omake.c,static,rot,float rot
+0x019329BC,4,src/omake.c,static,scale,float scale
+0x019329C0,4,src/omake.c,static,d,sceDmaChan *d
+0x019329C4,4,src/omake.c,static,caution,TEXT_MESSAGE *caution
+0x019329C8,4,src/omake.c,static,text,TEXT_MESSAGE *text
+0x019329CC,4,src/omake.c,static,yn,TEXT_MESSAGE *yn
+0x019329D0,4,src/omake.c,static,select,int select
+0x019329D4,4,src/omake.c,static,caution,TEXT_MESSAGE *caution
+0x019329D8,4,src/omake.c,static,text,TEXT_MESSAGE *text
+0x019329DC,4,src/omake.c,static,yn,TEXT_MESSAGE *yn
+0x019329E0,4,src/omake.c,static,pTaskFade,TASK *pTaskFade
+0x019329E4,4,src/omake.c,static,pTaskDeadEffect,TASK *pTaskDeadEffect
+0x019329E8,4,src/omake.c,static,fEndSaveTask,int fEndSaveTask
+0x019329EC,4,src/omake.c,static,pSaveTask,TASK *pSaveTask
+0x019329F0,4,src/omake.c,static,pLoadTask,TASK *pLoadTask
+0x019329F4,4,src/omake.c,static,fEndLoadTask,int fEndLoadTask
+0x019329F8,4,src/act_func.c,static,org_player,ACTOR *org_player
+0x019329FC,4,src/act_func.c,static,keep_icon_flg,u_int keep_icon_flg
+0x01932A00,4,src/load.c,static,act_cnt,int act_cnt
+0x01932A04,4,src/load.c,static,pFile,FILE_INFO *pFile
+0x01932A08,4,src/load.c,static,read_addr,u_int read_addr
+0x01932A0C,4,src/load.c,static,idx,int idx
+0x01932A10,4,src/load.c,static,af,ACT_FILE_INFO *af
+0x01932A14,4,src/load.c,static,read_addr,u_int read_addr
+0x01932A18,4,src/load.c,static,code,u_int code
+0x01932A1C,4,src/load.c,static,prev,ACTOR *prev
+0x01932A20,4,src/load.c,static,area_load_step,int area_load_step
+0x01932A24,4,src/load.c,static,LoadStartArea,int LoadStartArea
+0x01932A28,4,src/memory.c,static,memory_heap,char *memory_heap
+0x01932A2C,4,src/dialog.c,static,dialog_mode,int dialog_mode
+0x01932A30,4,src/apd.c,static,tex_adrs,u_int tex_adrs
+0x01932A34,4,src/apd.c,static,fWorldApdReadBusy,int fWorldApdReadBusy
+0x01932A38,4,src/mcard.c,static,mode,int mode
+0x01932A3C,4,src/mcard.c,static,mcard_task,TASK *mcard_task
+0x01932A40,4,src/mcard.c,static,write_step,int write_step
+0x01932A44,4,src/bbs.c,static,que_index,int que_index
+0x01932A48,4,disp/test.c,static,tex_adrs,u_int tex_adrs
+0x01932A50,4,disp/lhaps2.c,static,get_ptr,u_char *get_ptr
+0x01932A54,4,disp/lhaps2.c,static,buf1st_ptr,u_char *buf1st_ptr
+0x01932A58,4,disp/lhaps2.c,static,Nfile,int Nfile
+0x01932A5C,4,disp/lhaps2.c,static,Lzhpsx_ptr,LZH_EZ_HDR *Lzhpsx_ptr
+0x01932A60,4,disp/lhaps2.c,static,current_ptr,u_char *current_ptr
+0x01932A64,4,disp/lhaps2.c,static,last_ptr,u_char *last_ptr
+0x01932A68,2,disp/lhaps2.c,static,blocksize,u_short blocksize
+0x01932A6A,1,disp/lhaps2.c,static,subbitbuf,u_char subbitbuf
+0x01932A6B,1,disp/lhaps2.c,static,bitcount,u_char bitcount
+0x01932A6C,2,disp/lhaps2.c,static,bitbuf,u_short bitbuf
+0x01932A70,8,disp/lhaps2.c,static,compsize,u_long compsize
+0x01932A78,4,src/title.c,static,c,int c
+0x01932A7C,4,src/title.c,static,dmaGIF,sceDmaChan *dmaGIF
+0x01932A80,8,src/text.c,static,gsFontTex,GSTEXINFO gsFontTex
+0x01932A88,4,lib/disp_font.c,static,pCurrent,FNT_PACKET *pCurrent
+0x01932A8C,4,lib/disp_font.c,static,chanGif,sceDmaChan *chanGif
+0x01932A90,4,lib/disp_font.c,static,pos_x,int pos_x
+0x01932A94,4,lib/disp_font.c,static,pos_y,int pos_y
+0x01932A98,4,lib/disp_font.c,static,num_letter,int num_letter
+0x01932A9C,4,lib/disp_font.c,static,fnt_pitch,int fnt_pitch
+0x01932AA0,4,lib/disp_font.c,static,scrw,int scrw
+0x01932AA4,4,lib/disp_font.c,static,scrh,int scrh
+0x01932AA8,8,kjsys/kj_calc.c,static,a,long double a
+0x01932AB0,8,sound/ee/sd_file.c,static,_file_work,FILE_WORK _file_work
+0x01932AB8,4,sound/ee/sd_file.c,static,cur_ase_stack,int *cur_ase_stack
+0x01932ABC,4,sound/ee/sd_file.c,static,file_step,int (*file_step)()
+0x01932AC0,4,sound/ee/sd_file.c,static,zone_step,int (*zone_step)()
+0x01932AC4,4,sound/ee/sd_file.c,static,set_bank_step,int (*set_bank_step)()
+0x01932AC8,4,sound/ee/sd_util.c,static,SeCode,SE_CODE SeCode
+0x01932AD0,4,sound/ee/sd_util.c,static,SeCode,SE_CODE SeCode
+0x01932AD8,4,sound/ee/sd_util.c,static,SeCode,SE_CODE SeCode
+0x01932ADC,4,sound/ee/sd_util.c,static,dist,u_int dist
+0x01932AE0,4,sound/ee/sd_util.c,static,ang,float ang
+0x01932AE4,4,sound/ee/sd_util.c,static,x,float x
+0x01932AE8,4,sound/ee/sd_util.c,static,z,float z
+0x01932AEC,4,sound/ee/sd_util.c,static,exp_f,float exp_f
+0x01932AF0,4,sound/ee/sd_util.c,static,pan_f,float pan_f
+0x01932AF4,4,sound/ee/sd_util.c,static,v_width,float v_width
+0x01932AF8,4,sound/ee/sd_emo.c,static,emo_step,int (*emo_step)()
+0x01932AFC,4,sound/ee/sd_emo.c,static,gLF_Level,int gLF_Level
+0x01932B00,4,sound/ee/sd_emo.c,static,gMP_Level,int gMP_Level
+0x01932B04,4,sound/ee/sd_emo.c,static,gSM_Level,int gSM_Level
+0x01932B08,4,sound/ee/sd_emo.c,static,gBGM_Level,int gBGM_Level
+0x01932B0C,4,sound/ee/sd_emo.c,static,gNext_BGM_Level,int gNext_BGM_Level
+0x01932B10,4,sound/ee/sd_emo.c,static,gTempo,int gTempo
+0x01932B14,4,sound/ee/sd_emo.c,static,gNext_Tempo,int gNext_Tempo
+0x01932B18,4,sound/ee/sd_emo.c,static,gLF_OneLevel,float gLF_OneLevel
+0x01932B1C,4,sound/ee/sd_emo.c,static,gMP_OneLevel,float gMP_OneLevel
+0x01932B20,4,sound/ee/sd_emo.c,static,gSM_OneLevel,float gSM_OneLevel
+0x01932B24,4,sound/ee/sd_emo.c,static,gFadeCount,int gFadeCount
+0x01932B28,4,sound/ee/sd_emo.c,static,gFadeVol,float gFadeVol
+0x01932B2C,4,sound/ee/sd_emo.c,static,gSeqVol,float gSeqVol
+0x01932B30,4,sound/ee/sd_emo.c,static,gNowJinglePlay,int gNowJinglePlay
+0x01932B38,8,sound/ee/sd_se.c,static,se_param,SE_CALC_PARAM se_param
+0x01932B40,8,sound/ee/sd_se.c,static,se_param,SE_CALC_PARAM se_param
+0x01932B48,8,sound/ee/sd_se.c,static,se_param,SE_CALC_PARAM se_param
+0x01932B50,4,sound/ee/sd_se.c,static,Loop_Kazu,int Loop_Kazu
+0x01932B54,4,sound/ee/sd_seq.c,static,gFadeCount,int gFadeCount
+0x01932B58,4,sound/ee/sd_seq.c,static,gFadeVar,float gFadeVar
+0x01932B5C,4,sound/ee/sd_seq.c,static,gFadeVol,float gFadeVol
+0x01932B60,2,sound/ee/sd_seq.c,static,gVol,u_short gVol
+0x01932B62,2,sound/ee/sd_seq.c,static,gSystemVol,u_short gSystemVol
+0x01932B64,4,sound/ee/sd_cds.c,static,gFadeCount,int gFadeCount
+0x01932B68,4,sound/ee/sd_cds.c,static,gFadeVar,float gFadeVar
+0x01932B6C,4,sound/ee/sd_cds.c,static,gFadeVol,float gFadeVol
+0x01932D80,512,src/main.c,static,pad_dma_buf,u_long128 pad_dma_buf[2][16]
+0x01932F80,32,src/game.c,static,cr,_cd_read cr
+0x01932FA0,16,src/actor.c,static,paddata,u_int paddata[4]
+0x01932FB0,16384,src/actor.c,static,pactManagerTable,ACTOR *pactManagerTable[4096]
+0x01936FB0,7920,src/omake.c,static,col,sceVu0IVECTOR col[15][33]
+0x01938EA0,16,src/omake.c,static,rgba,sceVu0FVECTOR rgba
+0x01938EB0,16,src/omake.c,static,rgba,sceVu0FVECTOR rgba
+0x01938EC0,40000,src/omake.c,static,ball,BALL_WORK ball[500]
+0x01942B00,608,src/omake.c,static,vertex,sceVu0FVECTOR vertex[38]
+0x01942D60,64,src/omake.c,static,mWorld,sceVu0FMATRIX mWorld
+0x01942DA0,120,src/act_func.c,static,work_var,VAR work_var[15]
+0x01942E18,1024,src/act_func.c,static,w_buff,char w_buff[1024]
+0x01943218,256,src/act_func.c,static,param,char param[256]
+0x01943320,8192,src/load.c,static,act_data_table,_cd_read act_data_table[256]
+0x01945320,16,src/load.c,static,fp,FILE_INFO fp
+0x01945330,32,src/load.c,static,cr,_cd_read cr
+0x01945350,32,src/load.c,static,cr,_cd_read cr
+0x01945370,10240,src/load.c,static,local_data_table,LOCAL_DATA local_data_table[512]
+0x01947B70,17,src/memory.c,static,block_chain,struct memblock block_chain
+0x01947B90,16,src/apd.c,static,fi,FILE_INFO fi
+0x01947BA0,32,src/apd.c,static,cr,_cd_read cr
+0x01947BC0,32,src/apd.c,static,cr2,_cd_read cr2
+0x01947BE0,20,src/apd.c,static,wkReadApd,APD_READ_WORK wkReadApd
+0x01947BF8,12,src/apd.c,static,next_data_addr,NEXT_DATA_ADDR next_data_addr[3]
+0x01947C08,256,src/mcard.c,static,path,char path[256]
+0x01947D08,512,src/bbs.c,static,bbs_que,short bbs_que[256]
+0x01947F10,90112,disp/particle.c,static,kkp,KK_PARTICLE kkp[256]
+0x0195DF10,1024,disp/lhaps2.c,static,header,LZH_EZ_HDR header[32]
+0x0195E310,4096,lib/disp_font.c,static,msgbuf,char msgbuf[4096]
+0x0195F310,524288,lib/disp_font.c,static,pktbuf,u_long pktbuf[65536]
+0x019E2340,288,deci2drv/deci2drv.c,static,opt,OPT opt
+0x019E2480,65536,deci2drv/deci2drv.c,static,wbuf,char wbuf[65536]
+0x019F2480,65536,deci2drv/deci2drv.c,static,rbuf,char rbuf[65536]
+0x01A02480,256,sound/ee/sd_main.c,static,_gRpcData,RPC_CALL_DATA _gRpcData
+0x01A02580,34560,sound/ee/sd_main.c,static,_sbk_work,SBK_WORK _sbk_work[16]
+0x01A0AC80,204,sound/ee/sd_main.c,static,_sd_work,SD_WORK _sd_work
+0x01A0AD50,48,sound/ee/sd_main.c,static,_seq_bank,SEQ_BANK _seq_bank
+0x01A0AD80,40,sound/ee/sd_main.c,static,cd,sceSifClientData cd
+0x01A0ADB0,36,sound/ee/sd_file.c,static,_r_work,READ_WORK _r_work
+0x01A0ADD8,32,sound/ee/sd_file.c,static,gSBWork,SET_BANK_WORK gSBWork
+0x01A0ADF8,96,sound/ee/sd_file.c,static,_ase_cache,ASE_CACHE _ase_cache[12]
+0x01A0AE58,48,sound/ee/sd_file.c,static,ase_cache,ASE_CACHE *ase_cache[12]
+0x01A0AE88,96,sound/ee/sd_file.c,static,dt_name,char dt_name[96]
+0x01A0AEF0,290816,sound/ee/sd_file.c,static,_sys_dt,SYS_DATA _sys_dt
+0x01A51EF0,56,sound/ee/sd_file.c,static,ase_stack,int ase_stack[14]
+0x01A51F28,20,sound/ee/sd_emo.c,static,_emo_work,EMO_WORK _emo_work
+0x01A51F40,48,sound/ee/sd_se.c,static,FD,FADE_DATA FD[2]
+0x01A51F70,120,sound/ee/sd_se.c,static,Loop_Tbl,LOOP_DATA Loop_Tbl[10]
+0x01A51FE8,160,sound/ee/sd_se.c,static,sd_foot_no,u_int sd_foot_no[4][10]
+0x01A52090,2048,sound/ee/sd_cds.c,static,_cds_data,char _cds_data[2048]

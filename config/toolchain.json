@@ -1,0 +1,12 @@
+{
+  "compilers": "~/ps2-compilers",
+  "cc": "ee-gcc2.9-991111-01/bin/ee-gcc",
+  "as": "ee-gcc2.9-991111-01/ee/bin/as",
+  "cflags": "-O2 -g -G8 -fno-common",
+  "_ownflags": "each folder had its own options, which stand here in place of -O2; see NOTES.md, 'The compiler'",
+  "ownflags": "src/=-O2,-fshort-double,-fno-strict-aliasing disp/=-O2,-fshort-double,-fno-strict-aliasing lib/=-O2,-fshort-double,-fno-strict-aliasing deci2drv/=-O0",
+  "original": "/game/exo/pp2/",
+  "workdir": "disp/=src lib/=src",
+  "asflags": "-g -G8",
+  "encoding": "euc_jp"
+}
