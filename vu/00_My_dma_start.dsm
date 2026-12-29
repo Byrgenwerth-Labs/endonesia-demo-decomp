@@ -1,0 +1,288 @@
+; Cube demonstration packet, probably a sample. No My_dma_start or My_cube_start caller was
+; found in src/.
+; The DMA chain supplies four matrices at qwords 0, 4, 8 and 12. MulMatrix receives source
+; offsets in VI01 and VI02 and destination 16 in VI03. VI15 is its return link.
+; START0 reads the tag at TOP and extracts the loop count into VI10. VI03..06 step through
+; four parallel arrays. VF25 is the transformed position and Q receives 1/w. VI02 points past
+; the arrays to the outgoing tag. The mesh itself is external.
+;
+; .vutext +0x00000..+0x00910  (2320 bytes)
+; EE addresses are bytes. MPG and branch addresses count instruction pairs.
+; Inside MPG, _$name is the EE label and name is the VU branch target.
+    ;@base 0x017ea8c0
+
+My_dma_start:
+    DMAcnt 63
+    VIFNOP
+
+    ; .DVP.overlay..0x0.26019.33.0
+    MPG 0x000, 125
+    NOP                                       IADDIU VI01, VI00, 0
+    NOP                                       IADDIU VI02, VI00, 4
+    NOP                                       IADDIU VI03, VI00, 16
+    NOP                                       BAL VI15, MulMatrix
+    NOP                                       NOP
+    NOP                                       IADDIU VI01, VI00, 8
+    NOP                                       LQI.xyzw VF09, (VI01++)
+    NOP                                       LQI.xyzw VF10, (VI01++)
+    NOP                                       LQI.xyzw VF11, (VI01++)
+    NOP                                       LQI.xyzw VF12, (VI01++)
+    NOP                                       LQI.xyzw VF05, (VI01++)
+    NOP                                       LQI.xyzw VF06, (VI01++)
+    NOP                                       LQI.xyzw VF07, (VI01++)
+    NOP                                       LQI.xyzw VF08, (VI01++)
+    NOP                                       LQI.xyzw VF01, (VI01++)
+    NOP                                       LQI.xyzw VF02, (VI01++)
+    NOP                                       LQI.xyzw VF03, (VI01++)
+    NOP                                       LQI.xyzw VF04, (VI01++)
+    NOP[E]                                    NOP
+    NOP                                       NOP
+
+_$START0:                                         ; VU 0x014
+START0:
+    NOP                                       XTOP VI01
+    NOP                                       ILWR.x VI10, (VI01)
+    NOP                                       IADDIU VI11, VI00, 32767
+    NOP                                       IAND VI10, VI11, VI10
+    NOP                                       LQ.xyzw VF19, 0(VI01)
+    NOP                                       IADDIU VI03, VI01, 1
+    NOP                                       IADD VI04, VI03, VI10
+    NOP                                       IADD VI05, VI04, VI10
+    NOP                                       IADD VI06, VI05, VI10
+    NOP                                       IADD VI02, VI06, VI10
+    NOP                                       SQ.xyzw VF19, 0(VI02)
+    NOP                                       IADDIU VI07, VI02, 2
+    NOP                                       IADDIU VI08, VI02, 1
+    NOP                                       IADDIU VI09, VI02, 3
+
+_$LOOP:                                           ; VU 0x022
+LOOP:
+    NOP                                       LQI.xyzw VF20, (VI03++)
+    NOP                                       LQI.xyzw VF21, (VI04++)
+    NOP                                       LQI.xyzw VF22, (VI05++)
+    NOP                                       LQI.xyzw VF23, (VI06++)
+    MULAx.xyzw ACC, VF01, VF20x               NOP
+    MADDAy.xyzw ACC, VF02, VF20y              NOP
+    MADDAz.xyzw ACC, VF03, VF20z              NOP
+    MADDw.xyzw VF25, VF04, VF20w              NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       DIV Q, VF00w, VF25w
+    MULAx.xyzw ACC, VF05, VF21x               NOP
+    MADDAy.xyzw ACC, VF06, VF21y              NOP
+    MADDAz.xyzw ACC, VF07, VF21z              NOP
+    MADDw.xyzw VF13, VF08, VF21w              NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    MAXx.xyzw VF13, VF13, VF00x               NOP
+    MULq.xyzw VF28, VF25, Q                   NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    FTOI4.xyzw VF27, VF28                     NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       SQ.xyzw VF27, 0(VI09)
+    NOP                                       IADDIU VI09, VI09, 3
+    MULq.xyz VF27, VF23, Q                    NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       SQ.xyzw VF27, 0(VI08)
+    NOP                                       IADDIU VI08, VI08, 3
+    NOP                                       NOP
+    NOP                                       NOP
+    MULAx.xyzw ACC, VF09, VF13x               NOP
+    MADDAy.xyzw ACC, VF10, VF13y              NOP
+    MADDAz.xyzw ACC, VF11, VF13z              NOP
+    MADDw.xyzw VF14, VF12, VF13w              NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    MUL.xyz VF27, VF22, VF14                  NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    FTOI0.xyzw VF26, VF27                     NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       SQ.xyzw VF26, 0(VI07)
+    NOP                                       IADDIU VI07, VI07, 3
+    NOP                                       IADDI VI10, VI10, -1
+    NOP                                       IBNE VI10, VI00, LOOP
+    NOP                                       NOP
+    NOP                                       XGKICK VI02
+    NOP[E]                                    NOP
+    NOP                                       NOP
+    NOP                                       B START0
+    NOP                                       NOP
+
+_$MulMatrix:                                      ; VU 0x061
+MulMatrix:
+    NOP                                       LQI.xyzw VF08, (VI02++)
+    NOP                                       LQI.xyzw VF04, (VI01++)
+    NOP                                       LQI.xyzw VF05, (VI01++)
+    NOP                                       LQI.xyzw VF06, (VI01++)
+    NOP                                       LQI.xyzw VF07, (VI01++)
+    MULAx.xyzw ACC, VF04, VF08x               LQI.xyzw VF09, (VI02++)
+    MADDAy.xyzw ACC, VF05, VF08y              NOP
+    MADDAz.xyzw ACC, VF06, VF08z              NOP
+    MADDw.xyzw VF12, VF07, VF08w              NOP
+    MULAx.xyzw ACC, VF04, VF09x               LQI.xyzw VF10, (VI02++)
+    MADDAy.xyzw ACC, VF05, VF09y              NOP
+    MADDAz.xyzw ACC, VF06, VF09z              NOP
+    MADDw.xyzw VF13, VF07, VF09w              SQI.xyzw VF12, (VI03++)
+    MULAx.xyzw ACC, VF04, VF10x               LQI.xyzw VF11, (VI02++)
+    MADDAy.xyzw ACC, VF05, VF10y              NOP
+    MADDAz.xyzw ACC, VF06, VF10z              NOP
+    MADDw.xyzw VF14, VF07, VF10w              SQI.xyzw VF13, (VI03++)
+    MULAx.xyzw ACC, VF04, VF11x               NOP
+    MADDAy.xyzw ACC, VF05, VF11y              NOP
+    MADDAz.xyzw ACC, VF06, VF11z              NOP
+    MADDw.xyzw VF15, VF07, VF11w              SQI.xyzw VF14, (VI03++)
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       NOP
+    NOP                                       SQI.xyzw VF15, (VI03++)
+    NOP                                       NOP
+    NOP                                       JR VI15
+    NOP                                       NOP
+    .EndMPG
+    VIFNOP
+    VIFNOP
+    .EndDmaData
+
+My_dma_next:
+    DMAnext 19, My_cube_start
+    STCYCL 4, 4
+    UNPACK V4_32, 0, 4
+
+My_matrix:
+    .float 35.752483, 0.0, 0.0, 0.0
+    .float 0.0, -14.765776, 0.0, 0.0
+    .float 102.4, 102.4, 4995000.0, 0.05
+    .float 2048.0, 2048.0, 100000000.0, 1.0
+    .EndUNPACK
+    STCYCL 4, 4
+    UNPACK V4_32, 4, 4
+
+My_rot_trans_matrix:
+    .float 1.0, -0.0, -0.0, 0.0
+    .float 0.0, 1.0, -0.0, 0.0
+    .float 0.0, 0.0, 1.0, 0.0
+    .float 0.0, 0.0, 0.0, 1.0
+    .EndUNPACK
+    STCYCL 4, 4
+    UNPACK V4_32, 8, 4
+
+My_lcolor_matrix:
+    .float 0.8, 0.2, 0.2, 0.0
+    .float 0.2, 0.8, 0.2, 0.0
+    .float 0.2, 0.2, 0.8, 0.0
+    .float 0.2, 0.2, 0.2, 1.0
+    .EndUNPACK
+    STCYCL 4, 4
+    UNPACK V4_32, 12, 4
+
+My_light_matrix:
+    .float 0.0, -1.0, 0.0, 0.0
+    .float 1.0, 0.0, 0.0, 0.0
+    .float 0.0, 0.0, 0.0, 0.0
+    .float 0.0, 0.0, 0.0, 1.0
+    .EndUNPACK
+    MSCAL 0
+    BASE 0
+    OFFSET 512
+    VIFNOP
+    VIFNOP
+    VIFNOP
+    .EndDmaData
+
+    DMAend 0
+    VIFNOP
+    VIFNOP
+    .EndDmaData
+
+My_cube_start:
+    DMAcnt 58
+    STCYCL 4, 4
+    UNPACK[R] V4_32, 0, 1
+    GIFpacked prim=0x014, regs={ST,RGBAQ,XYZF2}, nloop=14, eop
+    .EndGIF
+    .EndUNPACK
+    STCYCL 4, 4
+    UNPACK[R] V4_32, 1, 56
+My_cube_vertices:
+    ; My_cube_vertices (the name is ours): cube geometry and vertex attributes, four arrays of 14 vectors
+    .float -5.0, -5.0, 5.0, 1.0
+    .float -5.0, -5.0, -5.0, 1.0
+    .float -5.0, 5.0, 5.0, 1.0
+    .float -5.0, 5.0, -5.0, 1.0
+    .float 5.0, 5.0, -5.0, 1.0
+    .float -5.0, -5.0, -5.0, 1.0
+    .float 5.0, -5.0, -5.0, 1.0
+    .float -5.0, -5.0, 5.0, 1.0
+    .float 5.0, -5.0, 5.0, 1.0
+    .float -5.0, 5.0, 5.0, 1.0
+    .float 5.0, 5.0, 5.0, 1.0
+    .float 5.0, 5.0, -5.0, 1.0
+    .float 5.0, -5.0, 5.0, 1.0
+    .float 5.0, -5.0, -5.0, 1.0
+
+    .float -1.0, 0.0, 0.0, 1.0
+    .float -1.0, 0.0, 0.0, 1.0
+    .float -1.0, 0.0, 0.0, 1.0
+    .float -1.0, 0.0, 0.0, 1.0
+    .float 0.0, 1.0, 0.0, 1.0
+    .float 0.0, 0.0, -1.0, 1.0
+    .float 0.0, 0.0, -1.0, 1.0
+    .float 0.0, -1.0, 0.0, 1.0
+    .float 0.0, -1.0, 0.0, 1.0
+    .float 0.0, 0.0, 1.0, 1.0
+    .float 0.0, 0.0, 1.0, 1.0
+    .float 0.0, 1.0, 0.0, 1.0
+    .float 1.0, 0.0, 0.0, 1.0
+    .float 1.0, 0.0, 0.0, 1.0
+
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+    .float 2e+02, 2e+02, 2e+02, 128.0
+
+    .float 0.0, 0.0, 1.0, 0.0
+    .float 0.0, 1.0, 1.0, 0.0
+    .float 1.0, 0.0, 1.0, 0.0
+    .float 1.0, 1.0, 1.0, 0.0
+    .float 0.0, 1.0, 1.0, 0.0
+    .float 1.0, 0.0, 1.0, 0.0
+    .float 0.0, 0.0, 1.0, 0.0
+    .float 1.0, 1.0, 1.0, 0.0
+    .float 0.0, 1.0, 1.0, 0.0
+    .float 1.0, 0.0, 1.0, 0.0
+    .float 0.0, 0.0, 1.0, 0.0
+    .float 0.0, 1.0, 1.0, 0.0
+    .float 1.0, 0.0, 1.0, 0.0
+    .float 1.0, 1.0, 1.0, 0.0
+    .EndUNPACK
+    MSCNT
+    VIFNOP
+    .EndDmaData
+
+    DMAend 0
+    VIFNOP
+    VIFNOP
+    .EndDmaData

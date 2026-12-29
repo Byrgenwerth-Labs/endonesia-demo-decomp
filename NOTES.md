@@ -19,7 +19,7 @@ The demo of Endonesia on the disc "PurePure Volume 1", PlayStation 2, Japan, `SL
 | newlib | 53 |
 | libgcc and the C++ runtime | 30 |
 
-The rest is what lies between them. `.vutext` (352 KB) has about 10 KB of programs for the vector units and four pictures.
+The rest is what lies between them. `.vutext` (352 KB) has about 12 KB of programs for the vector units and their data, which are in `vu/`, and four pictures, which `vu/` only names.
 
 **What counts:** 917 functions, 317,652 bytes, in 43 C files; 11 more files have only variables. 11 of the functions are assembly from the first to the last line (`config/original_asm.csv`, form 2 below) and are counted apart: 906 functions, 315,428 bytes are the measure.
 

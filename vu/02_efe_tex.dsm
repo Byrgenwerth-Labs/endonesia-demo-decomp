@@ -1,0 +1,20 @@
+; External graphics, grouped by adjacent linker symbols. No VU upload in this file.
+; disp/particle.c uses efe_tex. disp/emotion.c sends the loading leaf and font palettes
+; followed by their indexed pixels. disp/menu.c passes map_tex to kkLHAPS2Init. The open
+; ranges reserve the original addresses.
+;
+; .vutext +0x03060..+0x55ed0  (339568 bytes)
+; EE addresses are bytes. MPG and branch addresses count instruction pairs.
+; Inside MPG, _$name is the EE label and name is the VU branch target.
+
+efe_tex:
+    .space 33792  ;@open efe_tex, 0x017ed920, effects texture and palette
+
+loadleaf_tex:
+    .space 17408  ;@open loadleaf_tex, 0x017f5d20, loading leaf texture and palette
+
+map_tex:
+    .space 283248  ;@open map_tex, 0x017fa120, compressed map artwork
+
+moji_tex:
+    .space 5120  ;@open moji_tex, 0x0183f390, font texture and palette

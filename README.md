@@ -116,8 +116,10 @@ The map and the figures count the code that this project decompiles: 315,428 of 
 | **The studio's own:** `kjsys/kj_sys.cc`, `kj_0.cc` and `kj_1.cc` | 149 | 14,432 | **not decompiled**; C++ without debug info |
 | Functions of the game that are assembly in the original | 11 | 2,224 | listed in `config/original_asm.csv` |
 | Libraries that come with the tools: Sony's, the C library, GCC's | 795 | 139,060 | part of every PS2 game |
-| Four pictures, and about 10 KB of programs for the vector units, in one section |  | 351,952 | **the programs aren't decompiled** |
+| Four pictures: effects, the loading screen, the map, letters |  | 339,568 | from assembly files; only named in `vu/02_efe_tex.dsm` |
 | The kanji font, which stands among the code |  | 1,275,980 | data |
+
+The programs for the vector units, 12,384 bytes, are here: 3 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLPS_123.45.elf vu` compares them with the original, and all are identical. The figures don't count them.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
@@ -131,7 +133,7 @@ The map and the figures count the code that this project decompiles: 315,428 of 
 
 - **11 functions (2,224 bytes) are assembly as a whole** and are counted apart: `config/original_asm.csv`.
 - **The game's own, not counted:** `kjsys/kj_sys.cc`, `kj_0.cc` and `kj_1.cc`, 149 functions and 14,432 bytes, listed in `config/not_counted.csv`. They are C++ without debug info: no types, parameters, locals or lines, only names. Nothing could tell a good reconstruction from a guess.
-- **Left out:** Sony's libraries, the C library and the compiler's own functions, the programs of the vector units, and the kanji font, which alone takes 1,272 KB of the code section.
+- **Left out:** Sony's libraries, the C library and the compiler's own functions, four pictures, and the kanji font, which alone takes 1,272 KB of the code section.
 
 </details>
 <details>
