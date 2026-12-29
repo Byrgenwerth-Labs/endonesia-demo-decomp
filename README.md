@@ -103,6 +103,8 @@ A function counts as matched when its length and every instruction are identical
 
 <!-- status:figures -->904 of 906 functions matched (99.78%), 313,608 of 315,428 bytes (99.42%).
 
+<!-- linked:figures -->Linked: 28 of 43 files, 102,916 of 317,652 bytes (32.40%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
+
 </details>
 <details>
 <summary><b>What is missing</b></summary>
@@ -114,10 +116,12 @@ The map and the figures count the code that this project decompiles: 315,428 of 
 | **The studio's own:** `kjsys/kj_sys.cc`, `kj_0.cc` and `kj_1.cc` | 149 | 14,432 | **not decompiled**; C++ without debug info |
 | Functions of the game that are assembly in the original | 11 | 2,224 | listed in `config/original_asm.csv` |
 | Libraries that come with the tools: Sony's, the C library, GCC's | 795 | 139,060 | part of every PS2 game |
-| Programs for the vector units |  | 351,952 | **not decompiled**; not C |
+| Four pictures, and about 10 KB of programs for the vector units, in one section |  | 351,952 | **the programs aren't decompiled** |
 | The kanji font, which stands among the code |  | 1,275,980 | data |
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
+
+**Before any code is left out of this project, for whatever reason, the project's owner has to be asked.** That goes for people and for AI agents alike.
 
 </details>
 <details>

@@ -1,5 +1,7 @@
 # Source rules
 
+**Before any code is left out of this project, for whatever reason, the project's owner has to be asked.** That goes for people and for AI agents alike.
+
 What counts: every instruction and every address is the original's (`python tools/compare.py`), and `build/bin/rules` has no [match] finding. The aim is source that a programmer of 2000 could have written and that reads well; the bytes are its proof.
 **Which odd forms are accepted** stands in NOTES.md, "Accepted forms", and function by function in `config/accepted.csv`: the assembly of the two headers, SEND_GIF, SEND_VIF1, SEND_VIF0, SYNC_P, WAIT_DMA, the hardware's registers, `opt` in `deci2drv.c` with EventHandler's parameter, ASSERT, and what the numbers 9 to 27 name, most of them for one function each.
 **A new case** (assembly of a function's own, another `volatile` or macro of ours, an empty branch, a value that nothing reads) is accepted when the original's instructions or records show it, it was tested with and without, more natural forms don't match, and it invents least; guessed content only where something surely stood there, marked `guess`. NOTES.md, "How an odd form is decided", has the rule.

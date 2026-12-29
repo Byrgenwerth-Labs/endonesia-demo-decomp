@@ -1,0 +1,44 @@
+file,bytes,linked,why
+deci2drv/deci2drv.c,1908,no,.text: 1 of 479 words differ
+disp/core.c,1592,no,.sdata: overlaps another file; .text: 13 of 399 words differ
+disp/effect.c,24632,no,1 functions are not in its object
+disp/emotion.c,23876,no,.sdata: 5 of 7 words differ; .text: 11 of 5989 words differ
+disp/field.c,21048,no,1 functions are not in its object
+disp/gauge.c,13216,no,.text: 41 of 3314 words differ
+disp/kohji.c,15040,no,1 functions are not in its object
+disp/lhaps2.c,3964,yes,
+disp/menu.c,28944,no,.text: 16 of 7257 words differ
+disp/particle.c,31500,yes,
+disp/test.c,20904,no,2 functions are not in its object
+disp/vu0.c,1380,no,7 functions are not in its object
+kjsys/kj_calc.c,1972,yes,
+lib/debug_malloc.c,164,yes,
+lib/disp_font.c,1156,yes,
+lib/task.c,928,yes,
+sound/ee/sd_cds.c,1332,yes,
+sound/ee/sd_emo.c,2476,yes,
+sound/ee/sd_file.c,6472,no,.text: 7 of 1628 words differ
+sound/ee/sd_main.c,1392,yes,
+sound/ee/sd_mms.c,1700,yes,
+sound/ee/sd_se.c,5276,yes,
+sound/ee/sd_seq.c,1780,yes,
+sound/ee/sd_sys.c,364,yes,
+sound/ee/sd_util.c,1436,yes,
+sound/ee/sd_voice.c,1304,yes,
+src/act_func.c,30240,no,1 functions are not in its object
+src/actor.c,11532,yes,
+src/anime.c,504,yes,
+src/apd.c,7092,yes,
+src/bbs.c,1080,yes,
+src/decode.c,384,yes,
+src/dialog.c,332,yes,
+src/game.c,9332,yes,
+src/item.c,604,yes,
+src/load.c,3320,yes,
+src/main.c,5028,no,.text: 1 of 1262 words differ
+src/mcard.c,5644,yes,
+src/memory.c,600,yes,
+src/omake.c,18816,no,.bss: overlaps another file; .text: 2 of 4722 words differ
+src/text.c,1640,no,.text: 1 of 417 words differ
+src/title.c,880,yes,
+src/util.c,4868,yes,
