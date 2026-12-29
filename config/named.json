@@ -1,0 +1,14 @@
+[
+  {
+    "folder": "",
+    "cpp": "ee-gcc2.9-991111-01/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111-01/lib/gcc-lib/ee/2.9-ee-991111-01/cc1",
+    "as": "ee-gcc2.9-991111-01/ee/bin/as",
+    "cflags": "-O2 -G8 -fno-common -fno-exceptions",
+    "include": [
+      "named/include",
+      "include",
+      "src"
+    ]
+  }
+]

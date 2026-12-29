@@ -23,7 +23,7 @@ The rest is what lies between them. `.vutext` (352 KB) has about 12 KB of progra
 
 **What counts:** 917 functions, 317,652 bytes, in 43 C files; 11 more files have only variables. 11 of the functions are assembly from the first to the last line (`config/original_asm.csv`, form 2 below) and are counted apart: 906 functions, 315,428 bytes are the measure.
 
-**The game's own, not counted:** `kjsys/kj_sys.cc` (24 functions, 3,560 bytes), `kj_0.cc` (71: 6,480) and `kj_1.cc` (54: 4,392), together 149 functions and 14,432 bytes, listed in `config/not_counted.csv`. They are C++ and were compiled without debug info: there are the functions' names, but no types, parameters, locals or lines,
+**The game's own, not counted, in `named/`:** `kjsys/kj_sys.cc` (24 functions, 3,560 bytes), `kj_0.cc` (71: 6,480) and `kj_1.cc` (54: 4,392), together 149 functions and 14,432 bytes, listed in `config/not_counted.csv`. They are C++ and were compiled without debug info: there are the functions' names, but no types, parameters, locals or lines,
 so nothing would tell a good reconstruction from a guess. They work out the characters' feelings; `kj_calc.c` and the tables `kj_dat.c` and `kj_sdat.c`, which belong to them, have debug info and count.
 
 **Relatives:** none. A comparison with the functions of other PS2 programs that have symbols found no game nearer than 1.2 %. Of the 917 names seven other decompiled games share only general ones: main, init, init_work, search, send_message, FntPrint, each with other code.
@@ -37,7 +37,7 @@ So no sample of Sony's (film player, memory card) is in the game under a known n
 - **The clock** (`GAME_WORK.clock`): 30 is a minute, 1,800 an hour, 43,200 a day.
 - **The world** (`disp/field.c`): 12 areas of 4096 x 4096 in a row, each of 64 x 64 squares with a height, a texture and water. Four of them are in memory at a time.
 - **Drawing** (`disp/`): people and things are flat pictures of several parts (APD_WORK) in a world with depth. Packets are made in the scratchpad at 0x70000000 and sent from there. `disp/kohji.c` has the pictures and the camera, `test.c` draws them, `particle.c` has 31 kinds of particles, `effect.c` light, weather and changes of the whole picture.
-- **Feelings** (`kjsys/`, `disp/emotion.c`): hunger, tiredness and others of the player, which grow with the time. Most of it is C++ without debug info and isn't here.
+- **Feelings** (`kjsys/`, `disp/emotion.c`): hunger, tiredness and others of the player, which grow with the time. Most of it is C++ without debug info and stands in `named/kjsys/`.
 - **Sound** (`sound/ee/`): `SD_Call(sender, code, ...)` asks for everything. Bits 16 to 23 of the code are the number of values, bits 8 to 11 the part: effects, music, voices, recordings, files.
 - **Left over in the demo:** a menu for the programmers (actor_debug), the pause, saving and loading from game() and the memory card's questions in title(). Nothing leads to them.
 

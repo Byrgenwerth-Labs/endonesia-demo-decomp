@@ -113,13 +113,14 @@ The map and the figures count the code that this project decompiles: 315,428 of 
 
 | What | Functions | Bytes | |
 |---|---|---|---|
-| **The studio's own:** `kjsys/kj_sys.cc`, `kj_0.cc` and `kj_1.cc` | 149 | 14,432 | **not decompiled**; C++ without debug info |
 | Functions of the game that are assembly in the original | 11 | 2,224 | listed in `config/original_asm.csv` |
 | Libraries that come with the tools: Sony's, the C library, GCC's | 795 | 139,060 | part of every PS2 game |
 | Four pictures: effects, the loading screen, the map, letters |  | 339,568 | from assembly files; only named in `vu/02_efe_tex.dsm` |
 | The kanji font, which stands among the code |  | 1,275,980 | data |
 
 The programs for the vector units, 12,384 bytes, are here: 3 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLPS_123.45.elf vu` compares them with the original, and all are identical. The figures don't count them.
+
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: the three C++ files of `kjsys/`, which work out the characters' feelings. All 149 functions, 14,432 bytes, match, with everything they refer to: `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists them. The figures don't count them.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
@@ -132,7 +133,7 @@ The programs for the vector units, 12,384 bytes, are here: 3 files in [`vu/`](vu
 906 functions, 315,428 bytes, in 43 C files: the game's own code as far as it has debug info. 11 more files have only variables.
 
 - **11 functions (2,224 bytes) are assembly as a whole** and are counted apart: `config/original_asm.csv`.
-- **The game's own, not counted:** `kjsys/kj_sys.cc`, `kj_0.cc` and `kj_1.cc`, 149 functions and 14,432 bytes, listed in `config/not_counted.csv`. They are C++ without debug info: no types, parameters, locals or lines, only names. Nothing could tell a good reconstruction from a guess.
+- **The game's own, in `named/`:** `kjsys/kj_sys.cc`, `kj_0.cc` and `kj_1.cc`, 149 functions and 14,432 bytes, listed in `config/named.csv`. They are C++ without debug info: no types, parameters, locals or lines, only names. The instructions are the original's; the names of types, members and parameters are ours.
 - **Left out:** Sony's libraries, the C library and the compiler's own functions, four pictures, and the kanji font, which alone takes 1,272 KB of the code section.
 
 </details>
