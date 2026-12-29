@@ -105,6 +105,22 @@ A function counts as matched when its length and every instruction are identical
 
 </details>
 <details>
+<summary><b>What is missing</b></summary>
+
+The map and the figures count the code that this project decompiles: 315,428 of the 2,099,076 bytes of code in the executable (15%). The rest isn't here:
+
+| What | Functions | Bytes | |
+|---|---|---|---|
+| **The studio's own:** `kjsys/kj_sys.cc`, `kj_0.cc` and `kj_1.cc` | 149 | 14,432 | **not decompiled**; C++ without debug info |
+| Functions of the game that are assembly in the original | 11 | 2,224 | listed in `config/original_asm.csv` |
+| Libraries that come with the tools: Sony's, the C library, GCC's | 795 | 139,060 | part of every PS2 game |
+| Programs for the vector units |  | 351,952 | **not decompiled**; not C |
+| The kanji font, which stands among the code |  | 1,275,980 | data |
+
+[`config/left_out.csv`](config/left_out.csv) names every function of it.
+
+</details>
+<details>
 <summary><b>What counts</b></summary>
 
 906 functions, 315,428 bytes, in 43 C files: the game's own code as far as it has debug info. 11 more files have only variables.
