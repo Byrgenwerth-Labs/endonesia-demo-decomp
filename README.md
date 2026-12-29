@@ -1,4 +1,33 @@
-# Endonesia demo decompilation (Japan)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
+  <img src="docs/readme/banner-light.svg" alt="Endonesia. Demo, Japan. Four silent instructions remain. With the share of its functions and code matched so far." width="100%">
+</picture>
+
+<div align="center">
+
+*A byte-matching decompilation of Endonesia*<br>
+*(PlayStation 2, Japan): C that the original compiler turns back*<br>
+*into the game's own instructions, function by function.*
+
+</div>
+
+<div align="center">
+
+<sub>[status](docs/status.svg) &nbsp;·&nbsp; [what the code revealed](NOTES.md) &nbsp;·&nbsp; [which C gives which code](docs/idioms.md) &nbsp;·&nbsp; [the source rules](AGENTS.md)</sub>
+
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-how-it-works-dark.svg">
+  <img src="docs/readme/heading-how-it-works-light.svg" alt="How it works" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/how-it-works-dark.svg">
+  <img src="docs/readme/how-it-works-light.svg" alt="The source in src/ is compiled again with the original compiler and options, and compared with the original, function by function." width="100%">
+</picture>
 
 A byte-matching decompilation of the demo of **Endonesia** on the disc "PurePure Volume 1", PlayStation 2, Japan. Its executable still has the debug info, so types, names, source files and lines are the originals. It is C, and optimised but for one file.
 
@@ -6,18 +35,12 @@ A byte-matching decompilation of the demo of **Endonesia** on the disc "PurePure
 
 NOTES.md says how the compiler was found, what the executable holds, which odd forms the source has and why, and what is still open.
 
-No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. The texts and tables that stand in the code are here, because the source doesn't match without them. They belong to their owners.
-This is an unofficial project, not connected with the game's developer or publishers.
+<a id="setup"></a>
 
-## What counts
-
-906 functions, 315,428 bytes, in 43 C files: the game's own code as far as it has debug info. 11 more files have only variables.
-
-- **11 functions (2,224 bytes) are assembly as a whole** and are counted apart: `config/original_asm.csv`.
-- **The game's own, not counted:** `kjsys/kj_sys.cc`, `kj_0.cc` and `kj_1.cc`, 149 functions and 14,432 bytes, listed in `config/not_counted.csv`. They are C++ without debug info: no types, parameters, locals or lines, only names. Nothing could tell a good reconstruction from a guess.
-- **Left out:** Sony's libraries, the C library and the compiler's own functions, the programs of the vector units, and the kanji font, which alone takes 1,272 KB of the code section.
-
-## Setup
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-setup-dark.svg">
+  <img src="docs/readme/heading-setup-light.svg" alt="Setup" width="100%">
+</picture>
 
 1. Put the demo's executable, `SLPS_123.45` on the disc, in `orig/` as `SLPS_123.45.elf` (4,868,039 bytes). SHA-1: `602d3c24e05e446a2779f9524116c89b86552c65`
 2. Get `ee-gcc2.9-991111-01.tar.xz` (Sony's GCC, for Linux; SHA-1 `9d18c4bdf501c4ce0162591bf7a2dec8ef15b4e9`) from the release "compilers" of [decompme/compilers](https://github.com/decompme/compilers), and unpack it into a folder of its name under `~/ps2-compilers` in WSL:
@@ -34,7 +57,12 @@ This is an unofficial project, not connected with the game's developer or publis
 
 You need Python 3.9 or later. `pip install capstone` adds instruction text to the listings.
 
-## Working on a function
+<a id="working-on-a-function"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-working-dark.svg">
+  <img src="docs/readme/heading-working-light.svg" alt="Working on a function" width="100%">
+</picture>
 
 ```
 python tools/show.py UseItem                    # instructions with source lines, inlined functions, variables with registers
@@ -63,7 +91,31 @@ build/bin/rules                                 # check src/ against the source 
 
 A function counts as matched when its length and every instruction are identical, every address points at the same function, variable or constant as in the original, and it declares the same static variables. It must also pass the [match] rules (`rules`); until then it stands in `notes/open/`, not in `src/`.
 
-## Compiler
+<table>
+<tr>
+<td>
+<details>
+<summary><b>The progress map</b></summary>
+
+<img src="docs/status.svg" alt="Progress map" width="780">
+
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`.</sub>
+
+<!-- status:figures -->904 of 906 functions matched (99.78%), 313,608 of 315,428 bytes (99.42%).
+
+</details>
+<details>
+<summary><b>What counts</b></summary>
+
+906 functions, 315,428 bytes, in 43 C files: the game's own code as far as it has debug info. 11 more files have only variables.
+
+- **11 functions (2,224 bytes) are assembly as a whole** and are counted apart: `config/original_asm.csv`.
+- **The game's own, not counted:** `kjsys/kj_sys.cc`, `kj_0.cc` and `kj_1.cc`, 149 functions and 14,432 bytes, listed in `config/not_counted.csv`. They are C++ without debug info: no types, parameters, locals or lines, only names. Nothing could tell a good reconstruction from a guess.
+- **Left out:** Sony's libraries, the C library and the compiler's own functions, the programs of the vector units, and the kanji font, which alone takes 1,272 KB of the code section.
+
+</details>
+<details>
+<summary><b>Compiler</b></summary>
 
 | | |
 |---|---|
@@ -74,7 +126,9 @@ A function counts as matched when its length and every instruction are identical
 | `deci2drv/` | `-O0` |
 | Texts | UTF-8 in the source, EUC-JP for the compiler; the build converts them |
 
-## Layout
+</details>
+<details>
+<summary><b>Layout</b></summary>
 
 | Path | |
 |---|---|
@@ -92,18 +146,39 @@ A function counts as matched when its length and every instruction are identical
 | `NOTES.md` | what is known about the game and the compiler, and what is open |
 | `AGENTS.md` | the source rules |
 
-## Is the comparison to be trusted?
+</details>
+<details>
+<summary><b>Is the comparison to be trusted?</b></summary>
 
 `build/bin/mutate` plants a mistake in every matching function and compares again. Of 3,532 planted mistakes 2,890 compiled, and 20 of these still matched. All were read, and none is a hole: they compile to the same code. NOTES.md, "Tests of the tools", names them.
 
-The tools have tests of their own: `bash tools/selftest.sh FOLDER`, in WSL, where FOLDER is that of [Hard Hitter Tennis's decompilation](https://github.com/lemiur/hard-hitter-tennis-decomp). They need that game's executable in its `orig/`, and its compiler, `ee-gcc2.96`, beside this game's.
+The tools have tests of their own: `bash tools/selftest.sh FOLDER`, in WSL, where FOLDER is that of [Hard Hitter Tennis's decompilation](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp). They need that game's executable in its `orig/`, and its compiler, `ee-gcc2.96`, beside this game's.
 
-## Not done yet
+</details>
+<details>
+<summary><b>Not done yet</b></summary>
 
 - Two functions, 1,820 bytes: print_format and kkFinalDayEffect. Their instructions are the original's, but the assembler adds four `nop` to each. They stand in `notes/open/`, and NOTES.md, "The open functions", has what is known.
 - The game was never run for this project. What the comments say about it comes from reading the code.
 - There is no link step: functions are compared one by one, and no complete executable is built.
 
-## Credits
+</details>
+<details>
+<summary><b>Credits</b></summary>
 
-The tools come from the decompilations of [Hard Hitter Tennis](https://github.com/lemiur/hard-hitter-tennis-decomp), Go Go Golf, XGRA and XGIII. The compilers are kept by [decompme](https://github.com/decompme/compilers).
+The tools come from the decompilations of [Hard Hitter Tennis](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp), Go Go Golf, XGRA and XGIII. The compilers are kept by [decompme](https://github.com/decompme/compilers).
+
+</details>
+<details>
+<summary><b>Disclaimer</b></summary>
+
+No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. The texts and tables that stand in the code are here, because the source doesn't match without them. They belong to their owners.
+This is an unofficial project, not connected with the game's developer or publishers.
+
+Rights holders who have a concern about this repository can write to the e-mail address on
+[the organization's GitHub profile](https://github.com/Byrgenwerth-Labs).
+
+</details>
+</td>
+</tr>
+</table>
