@@ -391,8 +391,7 @@
       "named/shared/sony/02/libc/memcmp.c",
       "named/shared/sony/02/libc/memcpy.c",
       "named/shared/sony/02/libgraph/sync/graphdev.c",
-      "named/shared/sony/02/libkernl/klib.c",
-      "named/shared/sony/02/libkernl/sifcmd.c"
+      "named/shared/sony/02/libkernl/klib.c"
     ],
     "cpp": "ee-gcc2.9-991111-01/bin/ee-gcc",
     "cc1": "ee-gcc2.9-991111-01-dtls13010/lib/gcc-lib/ee/2.9-ee-991111-01/cc1",
@@ -405,8 +404,7 @@
   {
     "files": [
       "named/shared/sony/03/libc/memmove.c",
-      "named/shared/sony/03/libkernl/eeloadfile.c",
-      "named/shared/sony/03/libkernl/iopheap.c"
+      "named/shared/sony/03/libkernl/eeloadfile.c"
     ],
     "cpp": "ee-gcc2.9-991111-01/bin/ee-gcc",
     "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
