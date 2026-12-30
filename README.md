@@ -103,7 +103,7 @@ A function counts as matched when its length and every instruction are identical
 
 <!-- status:figures -->904 of 906 functions matched (99.78%), 313,608 of 315,428 bytes (99.42%).
 
-<!-- whole:figures -->With the libraries that the program contains: 1,053 of 1,850 functions (56.92%), 328,040 of 468,920 bytes (69.96%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/endonesia-demo-decomp) shows these.
+<!-- whole:figures -->With the libraries that the program contains: 1,589 of 1,850 functions (85.89%), 416,096 of 467,660 bytes (88.97%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/endonesia-demo-decomp) shows these.
 
 <!-- linked:figures -->Linked: 28 of 43 files, 102,916 of 317,652 bytes (32.40%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
 
@@ -116,13 +116,13 @@ The map and the first line of figures count the code of `src/`: 315,428 of the 2
 | What | Functions | Bytes | |
 |---|---|---|---|
 | Functions of the game that are assembly in the original | 11 | 2,224 | listed in `config/original_asm.csv` |
-| Libraries that come with the tools: Sony's, the C library, GCC's | 795 | 139,060 | part of every PS2 game |
+| Libraries that come with the tools: Sony's, the C library, GCC's | 220 | 36,608 | part of every PS2 game |
 | Four pictures: effects, the loading screen, the map, letters |  | 339,568 | from assembly files; only named in `vu/02_efe_tex.dsm` |
 | The kanji font, which stands among the code |  | 1,275,980 | data |
 
 The programs for the vector units, 12,384 bytes, are here: 3 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLPS_123.45.elf vu` compares them with the original, and all are identical. The figures don't count them.
 
-More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: the three C++ files of `kjsys/`, which work out the characters' feelings. All 149 functions, 14,432 bytes, match, with everything they refer to: `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists them. The map doesn't count them; the figures with the libraries do.
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: those parts of Sony's libraries, of the C library (newlib) and of GCC's own functions that are solved in one of these projects and have exactly the same instructions here (`named/shared/`). Of its 724 functions 685 match (102,488 bytes), with everything they refer to; 39 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The map doesn't count them; the figures with the libraries do. newlib and GCC's library are other people's work under their own licences: `named/shared/newlib/COPYING.NEWLIB`, `named/shared/newlib/COPYING.GCC` and the heads of the files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
@@ -136,7 +136,7 @@ More of the program's code is in [`named/`](named), compared by the functions' n
 
 - **11 functions (2,224 bytes) are assembly as a whole** and are counted apart: `config/original_asm.csv`.
 - **The game's own, in `named/`:** `kjsys/kj_sys.cc`, `kj_0.cc` and `kj_1.cc`, 149 functions and 14,432 bytes, listed in `config/named.csv`. They are C++ without debug info: no types, parameters, locals or lines, only names. The instructions are the original's; the names of types, members and parameters are ours.
-- **Left out:** Sony's libraries, the C library and the compiler's own functions, four pictures, and the kanji font, which alone takes 1,272 KB of the code section.
+- **Left out, apart from what `named/` has:** Sony's libraries, the C library and the compiler's own functions, four pictures, and the kanji font, which alone takes 1,272 KB of the code section.
 
 </details>
 <details>
